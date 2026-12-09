@@ -265,27 +265,31 @@ Record on your laptop or your phone, whichever you like. Find a spot away from t
 
 ### Set up on your phone
 
-1. Prop your phone at eye level. Decide upright or sideways, and keep it the same for every take.
+1. Prop your phone at eye level. Decide upright or sideways, and keep it the same for every take. Upright is the shape for YouTube Shorts and Instagram Reels.
 2. Put your laptop, with the script open, directly behind the phone. Your eyes stay close to the lens while you read.
 
 ### Set up on your laptop
 
-1. Open your laptop's camera app and switch it to video. On a Mac, open Photo Booth, or QuickTime Player and choose File > New Movie Recording. On Windows, open the Camera app.
+1. Open your laptop's camera app and switch it to video. On a Mac, open Photo Booth, or QuickTime Player and choose File > New Movie Recording. On Windows, open the Camera app. A laptop records sideways. That posts as a regular YouTube video or a LinkedIn post, not as a Short.
 2. Raise the laptop on a few books so the camera is at eye level.
 3. Make the script window small and move it to the top of the screen, right under the camera. Your eyes stay close to the lens while you read.
 
 ### Either way
 
-1. Face a window or a light, so the light is on your face.
-2. Plug in earbuds with a mic if you have them.
-3. Have your partner sit right beside the camera. They're your audience.
+1. Plug in earbuds with a mic if you have them, and keep the mic close to your mouth. Clear sound matters more than a sharp picture.
+2. Pick a small room with carpet or soft chairs if you can. Bare hallways and glass rooms echo.
+3. Face a window, so the light is on your face. Never sit with a window behind you.
+4. Sit about an arm's length from the camera.
+5. Turn on Do Not Disturb so nothing rings during a take.
+6. Have your partner sit right beside the camera. They're your audience.
 
 ### Record
 
-1. Record one numbered take at a time.
-2. Say it to your partner, not to the lens.
-3. If you flub a line, keep going to the end of the take. Then redo only that take.
-4. When every take is done, try one full run from start to finish.
+1. Record one sentence first and play it back. Fix the sound or the light now, before your real takes.
+2. Record one numbered take at a time. Pause for a second before you start and after you finish.
+3. Say it to your partner, not to the lens.
+4. If you flub a line, keep going to the end of the take. Then redo only that take.
+5. When every take is done, try one full run from start to finish.
 
 ### What you should see
 
@@ -293,7 +297,7 @@ One short clip per take, plus a full run if you tried one. On a phone they're in
 
 ### If you get stuck
 
-- **The room is noisy.** Hold the earbud mic close to your mouth and face a wall.
+- **The room is noisy or echoes.** Hold the earbud mic close to your mouth, and move to a smaller room with carpet or soft chairs.
 - **Your phone is out of space.** Record on your laptop instead. Or delete a few old videos you've already saved somewhere else.
 - **Nerves.** Record Take 1 three times and keep the best. Your first try is usually the stiffest one.
 
