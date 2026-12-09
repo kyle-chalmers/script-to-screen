@@ -8,15 +8,15 @@ One folder on your computer, with one folder inside it per video:
 
 ```
 My Videos/
-  voice.txt                      notes on how you talk, plus your newest spoken answers
+  voice.md                      notes on how you talk, plus your newest spoken answers
   2026-12-04 why your AC freezes/
-    answers.txt                  your answers, exactly as you said them
-    brief.txt                    the plan: your opening line, your story, the order
-    script.txt                   the script, in short numbered takes
-    check.txt                    the check report on your script
+    answers.md                  your answers, exactly as you said them
+    brief.md                    the plan: your opening line, your story, the order
+    script.md                   the script, in short numbered takes
+    check.md                    the check report on your script
 ```
 
-Every file is a plain `.txt` file, so it opens with a double-click on any Mac or PC.
+Every file is a Markdown file (the name ends in `.md`). That's plain text with a few simple marks, like `#` in front of a heading. Claude shows these files neatly, and any text editor opens them.
 
 ## Install
 
@@ -64,7 +64,7 @@ Claude Code is the version of Claude that works with files and folders on your c
 3. Open a new chat in any AI app and paste it in.
 4. Then say what you want, for example "capture my story".
 
-If the chat can't save files, Claude prints each file with its name on the line above. Copy each one into a plain text file with that name. `voice.txt` goes in My Videos, and the others go in a folder inside it named with today's date and your topic.
+If the chat can't save files, Claude prints each file with its name on the line above. Copy each one into a text file with that name. If your computer adds `.txt` to the end of the name, that's fine. `voice.md` goes in My Videos, and the others go in a folder inside it named with today's date and your topic.
 
 ## Use it
 

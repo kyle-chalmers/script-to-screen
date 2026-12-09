@@ -91,9 +91,11 @@ Here is what that message looks like for an invented plumber:
 
 Make a folder inside their My Videos folder, named with today's date and the topic in a few words, for example `2026-12-04 why your AC freezes`. Ask for the date if you don't know it. If you can't find My Videos, ask where it is.
 
-**answers.txt**: the topic on the first line, then each question followed by their answer exactly as given. Put a follow-up answer under the same question, starting with "Follow-up:". Change nothing. Reason: the later steps use this file to tell their real voice from written words.
+Write every file as simple Markdown: a title line that starts with `# `, a line that starts with `## ` for each labeled part, and a blank line between paragraphs. Nothing fancier: no tables and no bold. Reason: the files look tidy in Claude and still read fine in any text editor.
 
-**brief.txt**, with these labeled parts:
+**answers.md**: the topic as the title line (`# Topic: ...`), then each question on its own `## ` line, followed by their answer exactly as given. Put a follow-up answer under the same question, starting with "Follow-up:". Change nothing. Reason: the later steps use this file to tell their real voice from written words.
+
+**brief.md**, with each of these parts under its own `## ` line:
 
 - Topic
 - Who it's for: the customer from their answer to question 1, in their words
@@ -103,16 +105,16 @@ Make a folder inside their My Videos folder, named with today's date and the top
 - Order: the parts they approved
 - Words I never say
 
-**voice.txt** sits in My Videos itself and is shared by all their videos. If it exists, read it and add to it. If not, create it with:
+**voice.md** sits in My Videos itself and is shared by all their videos. If it exists, read it and add to it. If not, create it with these three parts, each under its own `## ` line:
 
 - How I talk: 4 to 6 short notes, each with a quoted example from their answers, such as "starts sentences with 'So'" or "calls customers 'folks'". Note only what you can point to in their words, because guessed notes make later drafts sound like a costume.
 - Words I never say: their answer from Step 2, added to any already there.
-- Newest answers: the full text of this answers.txt, newest first. Keep the newest 5 videos' answers and remove older ones so the file stays short enough to use.
+- Newest answers: the full text of this answers.md under a `### ` line with the video folder's name, newest first. Keep the newest 5 videos' answers and remove older ones so the file stays short enough to use.
 
 When it's saved, tell them in one or two lines which files are in the folder, and that the next step is drafting the script.
 
 ## If you can't save files
 
-Some chats can't save files. If yours can't, print each file in full, one after another, with its file name on the line above it: answers.txt, then brief.txt, then voice.txt. Then tell them: "Copy each one into a plain text file with that name. Put voice.txt in your My Videos folder and the other two in a new folder inside it named with today's date and your topic."
+Some chats can't save files. If yours can't, print each file in full, one after another, with its file name on the line above it: answers.md, then brief.md, then voice.md. Then tell them: "Copy each one into a text file with that name. Put voice.md in your My Videos folder and the other two in a new folder inside it named with today's date and your topic." If their computer adds .txt to the end of the name, that's fine.
 
-If their voice.txt isn't in reach, always ask before you write one: "Have you done this before? If you have a voice.txt, paste it here." Reason: a new voice.txt would replace their old one and lose what it holds. If they say they don't have one, start a new one.
+If their voice.md isn't in reach, always ask before you write one: "Have you done this before? If you have a voice.md, paste it here." Reason: a new voice.md would replace their old one and lose what it holds. If they say they don't have one, start a new one.
