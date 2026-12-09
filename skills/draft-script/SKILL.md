@@ -20,7 +20,7 @@ These files, from their My Videos folder:
 - answers.md, in the same folder: their answers exactly as spoken.
 - voice.md, in My Videos itself. This is their Voice DNA: notes on how they talk, a few answers in their own words, and earlier answers.
 
-If you can't open the files, ask the person to paste them one at a time, starting with brief.md. If they have no voice.md yet, go on without it. If they have no brief.md or answers.md, say: "Let's get your story first. Say 'capture my story' and I'll ask you four questions." Reason: without their spoken words, the script would sound like me.
+If you can't open the files, ask the person to paste them one at a time: brief.md, then answers.md, then voice.md. Wait for all three, or for them to say they have no voice.md, before you show the outline. If they have no voice.md yet, go on without it. If they have no brief.md or answers.md, say: "Let's get your story first. Say 'capture my story' and I'll ask you four questions." Reason: without their spoken words, the script would sound like me.
 
 ## Step 1: Outline first
 

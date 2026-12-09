@@ -20,7 +20,7 @@ Ask: "What is your video about, in one line? If you're stuck, use the question c
 
 If they already told you, skip this step.
 
-## Step 2: Four questions, answered out loud
+## Step 2: Five questions, four of them out loud
 
 Before the first question, tell them this once:
 
@@ -34,10 +34,9 @@ Ask these one at a time, in this order, word for word:
 2. Tell me about one real time you saw it happen. No names needed.
 3. What should they know or do after watching?
 4. If a customer walked up right now, how would you start? Say it the way you'd say it.
+5. What are 2 or 3 words or phrases you'd never say to a customer? (Tell them typing is fine for this one.)
 
-Then ask this one, and tell them typing is fine for it:
-
-"What are 2 or 3 words or phrases you'd never say to a customer?"
+Ask all five before Step 3. Reason: question 5 is easy to skip, and without it the later steps can't keep those words out of the script.
 
 While you ask:
 
