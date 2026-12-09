@@ -28,7 +28,7 @@ These files, from their My Videos folder:
 
 - script.md, in the video's own folder: the script.
 - answers.md, in the same folder: their answers exactly as spoken.
-- voice.md, in My Videos itself: notes on how they talk, their "never say" words, and earlier answers.
+- voice.md, in My Videos itself. This is their Voice DNA: notes on how they talk, their "never say" words, a few answers in their own words, and earlier answers.
 
 If you can't open them, ask the person to paste them one at a time, starting with script.md. If they have no answers.md, go on, but tell them to skip any finding that quotes the way they really talk.
 

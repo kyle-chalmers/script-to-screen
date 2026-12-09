@@ -8,7 +8,7 @@ One folder on your computer, with one folder inside it per video:
 
 ```
 My Videos/
-  voice.md                      notes on how you talk, plus your newest spoken answers
+  voice.md                      your Voice DNA: how you talk, plus your newest spoken answers
   2026-12-04 why your AC freezes/
     answers.md                  your answers, exactly as you said them
     brief.md                    the plan: your opening line, your story, the order

@@ -18,7 +18,7 @@ These files, from their My Videos folder:
 
 - brief.md, in the video's own folder: the topic, who it's for, the hook (their opening line), the real moment, what to do after, the order, and words they never say.
 - answers.md, in the same folder: their answers exactly as spoken.
-- voice.md, in My Videos itself: notes on how they talk, and earlier answers.
+- voice.md, in My Videos itself. This is their Voice DNA: notes on how they talk, a few answers in their own words, and earlier answers.
 
 If you can't open the files, ask the person to paste them one at a time, starting with brief.md. If they have no voice.md yet, go on without it. If they have no brief.md or answers.md, say: "Let's get your story first. Say 'capture my story' and I'll ask you four questions." Reason: without their spoken words, the script would sound like me.
 
@@ -55,7 +55,7 @@ Only after yes.
 Where the words come from:
 
 - answers.md is your main guide to how they talk. Reuse their phrases, their names for things, and the way they start and join sentences. If they say "the unit outside", don't write "condenser". Reason: their customers know that voice.
-- voice.md notes come second. Use them where answers.md doesn't show you something.
+- voice.md notes come second. Use them where answers.md doesn't show you something. Its In my own words part, if it's there, shows a phrase they use a lot and how they sign off. Use one only where it fits, and never put a belief from it into the script unless this video's answers say it too.
 - Never use their "never say" words. They told you so.
 - Use no fact, number, price, time, customer reaction or habit of theirs that isn't in answers.md. Where the script needs one, write `[ask: ...]` with the question, for example: "Let it thaw for [ask: how long does it take to thaw?] before you turn it back on." Reason: anything you invent, they will say on camera as if it were true.
 - Keep the hook in their words. You may drop filler sounds like "um" and "uh". Change nothing else.

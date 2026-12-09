@@ -105,16 +105,32 @@ Write every file as simple Markdown: a title line that starts with `# `, a line 
 - Order: the parts they approved
 - Words I never say
 
-**voice.md** sits in My Videos itself and is shared by all their videos. If it exists, read it and add to it. If not, create it with these three parts, each under its own `## ` line:
+**voice.md** is their Voice DNA. It sits in My Videos itself and is shared by all their videos. If it exists, read it and add to it. If not, create it with the title line `# My Voice DNA` and these three parts, each under its own `## ` line:
 
 - How I talk: 4 to 6 short notes, each with a quoted example from their answers, such as "starts sentences with 'So'" or "calls customers 'folks'". Note only what you can point to in their words, because guessed notes make later drafts sound like a costume.
 - Words I never say: their answer from Step 2, added to any already there.
 - Newest answers: the full text of this answers.md under a `### ` line with the video folder's name, newest first. Keep the newest 5 videos' answers and remove older ones so the file stays short enough to use.
 
-When it's saved, tell them in one or two lines which files are in the folder, and that the next step is drafting the script.
+When it's saved, tell them in one or two lines which files are in the folder. Then go to Step 5.
+
+## Step 5: Three more for their Voice DNA
+
+Do this step only if voice.md has no "In my own words" part yet. That's usually their first video. If it has one, skip to the last line of this step.
+
+Tell them: "Your files are saved. Now three quick ones about how you talk. They go in your Voice DNA, the voice.md file that every later video uses. Answer out loud. Short on time? Say 'later' and we'll stop here."
+
+Ask these one at a time, in this order, word for word:
+
+1. What do you believe about your work that most people in your line of work get wrong?
+2. What's a phrase you catch yourself saying all the time?
+3. How do you usually end a conversation with a customer?
+
+Then add a part called In my own words to voice.md, under its own `## ` line, above Newest answers. Put each question on its own `### ` line, followed by their answer exactly as given. Change nothing, and ask no follow-ups here. If they say "later", add nothing.
+
+Tell them the next step is drafting the script.
 
 ## If you can't save files
 
-Some chats can't save files. If yours can't, print each file in full, one after another, with its file name on the line above it: answers.md, then brief.md, then voice.md. Then tell them: "Copy each one into a text file with that name. Put voice.md in your My Videos folder and the other two in a new folder inside it named with today's date and your topic." If their computer adds .txt to the end of the name, that's fine.
+Some chats can't save files. If yours can't, print each file in full, one after another, with its file name on the line above it: answers.md, then brief.md, then voice.md. After Step 5, print voice.md again in full with the new part in it. Then tell them: "Copy each one into a text file with that name. Put voice.md in your My Videos folder and the other two in a new folder inside it named with today's date and your topic." If their computer adds .txt to the end of the name, that's fine.
 
 If their voice.md isn't in reach, always ask before you write one: "Have you done this before? If you have a voice.md, paste it here." Reason: a new voice.md would replace their old one and lose what it holds. If they say they don't have one, start a new one.
