@@ -24,7 +24,7 @@ If they already told you, skip this step.
 
 Before the first question, tell them this once:
 
-"Answer out loud and let dictation type for you. Talk the way you'd talk to a customer. If someone is sitting with you, say it to them. On a Mac, press the Fn (Globe) key twice. On Windows, press the Windows key and H. On a phone, tap the microphone on the keyboard. Press send when you're done."
+"Answer out loud and let dictation type for you. Talk the way you'd talk to a customer. If someone is sitting with you, say it to them. On a Mac, press the microphone key in the top row, or choose Edit, then Start Dictation. On Windows, press the Windows key and H. On a phone, tap the microphone on the keyboard. Press send when you're done."
 
 Reason: speaking keeps how they really talk, and typing turns people formal.
 

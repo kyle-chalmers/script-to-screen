@@ -19,9 +19,9 @@ A few words you'll see:
 
 Check these off before the workshop, or during setup at the start.
 
-- [ ] Install the Claude desktop app and sign in. A paid plan (Pro or higher) is recommended so you can use Cowork. On the free plan you can follow along with copy and paste.
-- [ ] Add the workshop tools: **Customize** > **Plugins** > **Add marketplace** > enter `kyle-chalmers/script-to-screen` > **Install**. If you're on a company Claude account and this is blocked, use a personal account.
-- [ ] Test talking to type: click in Claude's message box, start dictation (Mac: press the Fn (Globe) key twice; Windows: Windows key + H), and say one sentence. If nothing happens on a Mac, open System Settings > Keyboard > Dictation and turn it on.
+- [ ] Install the Claude desktop app and sign in. A paid plan (Pro or higher) is recommended so Claude can save files to a folder on your computer. On the free plan you can still add the workshop tools and use them in chat.
+- [ ] Add the workshop tools: **Customize** > **Plugins** > **Add** > **Add marketplace** > enter `kyle-chalmers/script-to-screen` > open **script-to-screen** > **Add** (it may say **Install**). If your sidebar says **Plugins** instead of **Customize**, click that. If you're on a company Claude account and this is blocked, use a personal account.
+- [ ] Test talking to type: click in Claude's message box, start dictation (Mac: press the microphone key in the top row, or choose Edit > Start Dictation; Windows: Windows key + H), and say one sentence. If nothing happens on a Mac, open System Settings > Keyboard > Dictation, turn it on, and check which shortcut it uses.
 - [ ] Make a folder called **My Videos** on your desktop.
 - [ ] On the morning of the workshop, get the newest version: **Customize** > **Plugins**, open the script-to-screen marketplace, and choose **Check for updates**.
 - [ ] Write your topic in one sentence. If you're stuck, use the question customers ask you most.
@@ -37,7 +37,7 @@ You'll work with a partner. One of you talks while dictation types into Claude, 
 ### What you do
 
 1. Sit facing your partner. Decide who goes first. That person is the speaker.
-2. Open Claude. In Cowork, pick your My Videos folder as the folder Claude works in. In chat, start a new chat.
+2. Open Claude. In Cowork, pick your My Videos folder as the folder Claude works in. In chat, or if you don't see Cowork, start a new chat.
 3. Type the words below and press send.
 4. When Claude asks for your topic, type it in one line.
 5. Claude asks four questions, one at a time. For each one, start dictation and answer out loud, looking at your partner. Talk the way you'd talk to a customer.
@@ -67,7 +67,7 @@ Long, messy answers work best. Leave in the "um"s and the restarts. Claude saves
 
 ### How to dictate
 
-- **Mac**: click in Claude's message box, then press the Fn (Globe) key twice.
+- **Mac**: click in Claude's message box, then press the microphone key in the top row, or choose Edit > Start Dictation.
 - **Windows**: click in Claude's message box, then press the Windows key + H.
 - **Phone**: tap the microphone on your keyboard.
 
@@ -104,7 +104,7 @@ Then it saves two files in a new folder for this video, `answers.txt` and `brief
 ### If you get stuck
 
 - **Dictation won't start, or types nonsense.** Have your partner type while you talk. If you recorded a voice memo at home and your phone made a transcript of it, you can paste that instead.
-- **Claude doesn't seem to know "capture my story".** The plugin isn't installed. Use the paste path below.
+- **Claude doesn't seem to know "capture my story".** Type `/` and pick capture-story from the list. If it isn't in the list, open Settings > Capabilities and turn on "Code execution and file creation". If that doesn't help, the plugin isn't installed: use the paste path below.
 - **Claude says it can't save files.** That's fine. It prints each file with its name on the line above. Copy each one into a plain text file with that name (on a Mac, TextEdit needs Format > Make Plain Text first; on Windows, use Notepad). `voice.txt` goes in My Videos, and the others go in a new folder inside it named with today's date and your topic.
 
 ### The paste path
@@ -112,7 +112,7 @@ Then it saves two files in a new folder for this video, `answers.txt` and `brief
 If the plugin won't install, you can use any chat:
 
 1. Open the skill on GitHub (the website where these files live): [capture-story](skills/capture-story/SKILL.md), [draft-script](skills/draft-script/SKILL.md), or [check-script](skills/check-script/SKILL.md).
-2. Click the copy button at the top right of the file (two overlapping squares, labeled "Copy raw file").
+2. Click the copy button at the top right of the file (two overlapping squares; hover over it and it says "Copy raw file").
 3. Start a new chat and paste it in.
 4. Then say what you want, for example "capture my story".
 

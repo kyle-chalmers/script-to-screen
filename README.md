@@ -27,16 +27,18 @@ Pick the path that matches how you use Claude. A plugin is a package that adds s
 Cowork is a tab in the Claude desktop app where Claude can open and save files in a folder you choose. Chat is the regular Claude conversation, in the app or in your browser.
 
 1. Open the Claude desktop app, or go to claude.ai in your browser, and sign in.
-2. Go to **Customize**, then **Plugins**.
-3. Choose **Add marketplace**.
+2. Go to **Customize**, then **Plugins**. Some sidebars show **Plugins** on its own.
+3. Choose **Add**, then **Add marketplace**.
 4. Enter `kyle-chalmers/script-to-screen` and confirm.
-5. Find **script-to-screen** in the list and choose **Install**.
+5. Open **script-to-screen** and choose **Add** (on some screens the button says **Install**).
+6. Check that it works: start a new chat and type "capture my story". Claude should ask what your video is about.
 
 Good to know:
 
-- A paid Claude plan is recommended.
+- A paid Claude plan is recommended, so Claude can save files to a folder on your computer. On the free plan you can still add the plugin and use it in chat.
+- If Claude doesn't react to "capture my story", type `/` and pick **capture-story** from the list. If it isn't there, open **Settings** > **Capabilities** and turn on **Code execution and file creation**.
 - If you sign in with a company Claude account, your company may block adding a marketplace. Use a personal account instead.
-- If adding the marketplace doesn't work, download these files as one ZIP file instead. Go to the [project page on GitHub](https://github.com/kyle-chalmers/script-to-screen) (the website where these files live), choose **Code**, then **Download ZIP**. Then in **Customize** > **Plugins**, choose **Add** > **Upload plugin** and pick the ZIP file.
+- If adding the marketplace doesn't work, download these files as one ZIP file instead. Go to the [project page on GitHub](https://github.com/kyle-chalmers/script-to-screen) (the website where these files live), choose **Code**, then **Download ZIP**. Then in **Customize** > **Plugins**, choose **Add** > **Upload plugin** and pick the ZIP file. A company account that blocks plugins blocks this too.
 
 ### Path B: Claude Code
 
@@ -58,7 +60,7 @@ Claude Code is the version of Claude that works with files and folders on your c
    - [capture-story](skills/capture-story/SKILL.md)
    - [draft-script](skills/draft-script/SKILL.md)
    - [check-script](skills/check-script/SKILL.md)
-2. Click the copy button at the top right of the file (two overlapping squares, labeled "Copy raw file").
+2. Click the copy button at the top right of the file (two overlapping squares; hover over it and it says "Copy raw file").
 3. Open a new chat in any AI app and paste it in.
 4. Then say what you want, for example "capture my story".
 
