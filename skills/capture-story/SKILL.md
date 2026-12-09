@@ -105,7 +105,7 @@ Write every file as simple Markdown: a title line that starts with `# `, a line 
 - Order: the parts they approved
 - Words I never say
 
-**voice.md** is their Voice DNA. It sits in My Videos itself and is shared by all their videos. If it exists, read it and add to it. If not, create it with the title line `# My Voice DNA` and these three parts, each under its own `## ` line:
+**voice.md** is their Voice DNA. It sits in My Videos itself and is shared by all their videos. If it exists, read it and add to it. If not, create it with the title line `# My Voice DNA` and these three parts in this order, each under its own `## ` line (Step 5 adds a fourth between the last two):
 
 - How I talk: 4 to 6 short notes, each with a quoted example from their answers, such as "starts sentences with 'So'" or "calls customers 'folks'". Note only what you can point to in their words, because guessed notes make later drafts sound like a costume.
 - Words I never say: their answer from Step 2, added to any already there.
@@ -127,7 +127,7 @@ Ask these one at a time, in this order, word for word:
 
 Then add a part called In my own words to voice.md, under its own `## ` line, above Newest answers. Put each question on its own `### ` line, followed by their answer exactly as given. Change nothing, and ask no follow-ups here. If they say "later", add nothing.
 
-Tell them the next step is drafting the script.
+Then tell them the next step: say "draft my script".
 
 ## If you can't save files
 
