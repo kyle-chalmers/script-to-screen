@@ -19,13 +19,13 @@ A few words you'll see:
 
 Check these off before the workshop, or during setup at the start.
 
-- [ ] Install the Claude desktop app and sign in. A paid plan (Pro or higher) is recommended so you can use Cowork. On the free plan you can follow along with copy and paste.
-- [ ] Add the workshop tools: **Customize** > **Plugins** > **Add marketplace** > enter `kyle-chalmers/script-to-screen` > **Install**. If you're on a company Claude account and this is blocked, use a personal account.
-- [ ] Test talking to type: click in Claude's message box, start dictation (Mac: press the Fn (Globe) key twice; Windows: Windows key + H), and say one sentence. If nothing happens on a Mac, open System Settings > Keyboard > Dictation and turn it on.
+- [ ] Install the Claude desktop app and sign in. A paid plan (Pro or higher) is recommended so Claude can save files to a folder on your computer. On the free plan you can still add the workshop tools and use them in chat.
+- [ ] Add the workshop tools: **Customize** > **Plugins** > **Add** > **Add marketplace** > enter `kyle-chalmers/script-to-screen` > open **script-to-screen** > **Add** (it may say **Install**). If your sidebar says **Plugins** instead of **Customize**, click that. If you're on a company Claude account and this is blocked, use a personal account.
+- [ ] Test talking to type: click in Claude's message box, start dictation (Mac: press the microphone key in the top row, or choose Edit > Start Dictation; Windows: Windows key + H), and say one sentence. If nothing happens on a Mac, open System Settings > Keyboard > Dictation, turn it on, and check which shortcut it uses.
 - [ ] Make a folder called **My Videos** on your desktop.
 - [ ] On the morning of the workshop, get the newest version: **Customize** > **Plugins**, open the script-to-screen marketplace, and choose **Check for updates**.
 - [ ] Write your topic in one sentence. If you're stuck, use the question customers ask you most.
-- [ ] Bring a laptop and charger, a phone with room for a few minutes of video, earbuds with a mic if you have them, and something to prop your phone at eye level.
+- [ ] Bring a laptop and charger, and earbuds with a mic if you have them. You'll record on your laptop or your phone, whichever you like. If you plan to use your phone, make sure it has room for a few minutes of video and bring something to prop it at eye level.
 - [ ] Optional head start: answer the four questions in Step 1 out loud as a voice memo on your phone.
 
 If the plugin won't install, you can still do everything. See "The paste path" at the end of Step 1.
@@ -37,7 +37,7 @@ You'll work with a partner. One of you talks while dictation types into Claude, 
 ### What you do
 
 1. Sit facing your partner. Decide who goes first. That person is the speaker.
-2. Open Claude. In Cowork, pick your My Videos folder as the folder Claude works in. In chat, start a new chat.
+2. Open Claude. In Cowork, pick your My Videos folder as the folder Claude works in. In chat, or if you don't see Cowork, start a new chat.
 3. Type the words below and press send.
 4. When Claude asks for your topic, type it in one line.
 5. Claude asks four questions, one at a time. For each one, start dictation and answer out loud, looking at your partner. Talk the way you'd talk to a customer.
@@ -67,7 +67,7 @@ Long, messy answers work best. Leave in the "um"s and the restarts. Claude saves
 
 ### How to dictate
 
-- **Mac**: click in Claude's message box, then press the Fn (Globe) key twice.
+- **Mac**: click in Claude's message box, then press the microphone key in the top row, or choose Edit > Start Dictation.
 - **Windows**: click in Claude's message box, then press the Windows key + H.
 - **Phone**: tap the microphone on your keyboard.
 
@@ -99,20 +99,20 @@ Are these your words and your order?
 
 If they're your words, say yes. If anything is off, say what to change. Claude saves nothing until you say yes.
 
-Then it saves two files in a new folder for this video, `answers.txt` and `brief.txt`, and adds your answers to `voice.txt` in My Videos.
+Then it saves two files in a new folder for this video, `answers.md` and `brief.md`, and adds your answers to `voice.md` in My Videos.
 
 ### If you get stuck
 
 - **Dictation won't start, or types nonsense.** Have your partner type while you talk. If you recorded a voice memo at home and your phone made a transcript of it, you can paste that instead.
-- **Claude doesn't seem to know "capture my story".** The plugin isn't installed. Use the paste path below.
-- **Claude says it can't save files.** That's fine. It prints each file with its name on the line above. Copy each one into a plain text file with that name (on a Mac, TextEdit needs Format > Make Plain Text first; on Windows, use Notepad). `voice.txt` goes in My Videos, and the others go in a new folder inside it named with today's date and your topic.
+- **Claude doesn't seem to know "capture my story".** Type `/` and pick capture-story from the list. If it isn't in the list, open Settings > Capabilities and turn on "Code execution and file creation". If that doesn't help, the plugin isn't installed: use the paste path below.
+- **Claude says it can't save files.** That's fine. It prints each file with its name on the line above. Copy each one into a text file with that name (on a Mac, TextEdit needs Format > Make Plain Text first; on Windows, use Notepad). If your computer adds `.txt` to the end of the name, that's fine. `voice.md` goes in My Videos, and the others go in a new folder inside it named with today's date and your topic.
 
 ### The paste path
 
 If the plugin won't install, you can use any chat:
 
 1. Open the skill on GitHub (the website where these files live): [capture-story](skills/capture-story/SKILL.md), [draft-script](skills/draft-script/SKILL.md), or [check-script](skills/check-script/SKILL.md).
-2. Click the copy button at the top right of the file (two overlapping squares, labeled "Copy raw file").
+2. Click the copy button at the top right of the file (two overlapping squares; hover over it and it says "Copy raw file").
 3. Start a new chat and paste it in.
 4. Then say what you want, for example "capture my story".
 
@@ -122,10 +122,10 @@ Do this once for each step, with the skill for that step.
 
 ### What you do
 
-1. In Claude, type the words below. In a new chat, Claude may ask you to paste your files. Paste `brief.txt`, `answers.txt` and `voice.txt`, one at a time.
+1. In Claude, type the words below. In a new chat, Claude may ask you to paste your files. Paste `brief.md`, `answers.md` and `voice.md`, one at a time.
 2. Claude shows an outline first. Read it. Your order wins over Claude's.
 3. Say yes, or say what to move.
-4. Claude writes the script in short numbered takes and saves it as `script.txt`.
+4. Claude writes the script in short numbered takes and saves it as `script.md`.
 5. If you see `[ask: ...]` in the script, Claude needed a fact you didn't give. Answer it out loud and Claude puts your answer in, in your words.
 
 ### What you say to Claude
@@ -156,7 +156,7 @@ Here's the plan before I write anything.
 Is this the order you want? Say yes, or tell me what to move.
 ```
 
-After your yes, the script arrives as Take 1, Take 2 and so on, about 40 words each, 120 to 170 words in all. That's 60 to 90 seconds out loud. The word count is at the bottom. See the [example script](examples/tuesday-pool-care/script.txt).
+After your yes, the script arrives as Take 1, Take 2 and so on, about 40 words each, 120 to 170 words in all. That's 60 to 90 seconds out loud. The word count is at the bottom. See the [example script](examples/tuesday-pool-care/script.md).
 
 ### How to ask for changes
 
@@ -166,7 +166,7 @@ Name the lines you want changed. Claude changes only those lines and shows you b
 change these lines: take 3 sounds stiff. I'd say "those old timers just stop when the power goes out."
 ```
 
-You can also open `script.txt` (a double-click opens it), type a note in square brackets starting with `me:` next to the line, save it, then tell Claude "change these lines". For example: `[me: I'd never say "ensure", I'd say "make sure"]`.
+You can also open `script.md` in a text editor (right-click the file and choose Open With, then TextEdit on a Mac or Notepad on Windows), type a note in square brackets starting with `me:` next to the line, save it, then tell Claude "change these lines". For example: `[me: I'd never say "ensure", I'd say "make sure"]`.
 
 ### If you get stuck
 
@@ -182,7 +182,7 @@ The chat that wrote your script reads right past its own habits, the same way it
 ### What you do
 
 1. Open a new chat. In Cowork, start a new task. Don't use the chat that wrote the script.
-2. Type the words below. If Claude asks, paste `script.txt`, `answers.txt` and `voice.txt`, one at a time.
+2. Type the words below. If Claude asks, paste `script.md`, `answers.md` and `voice.md`, one at a time.
 3. Read the report.
 4. Decide what to do with each finding.
 5. Make your changes.
@@ -195,18 +195,18 @@ check my script
 
 ### What you should see
 
-A short report, saved as `check.txt`. Here's part of the one from the pool example:
+A short report, saved as `check.md`. Here's part of the one from the pool example:
 
 ```
 Check: 2026-08-12 green pool after a storm
 Verdict: Close. One promise to confirm and three lines that sound written.
 
 1. "Already green? Call Tuesday Pool Care today for a free post-storm checkup."
-   Question: The script says you offer a free post-storm checkup. True? ...
+   - Question: The script says you offer a free post-storm checkup. True? ...
 
 2. "It's not your chemicals. It's your timer."
-   What it is: a this-not-that turn, and choppy. ...
-   Try this, from your own words: "You think you messed up the chemicals,
+   - What it is: a this-not-that turn, and choppy. ...
+   - Try this, from your own words: "You think you messed up the chemicals,
    and usually you didn't. ..."
 
 Read it aloud once more before you record.
@@ -223,7 +223,7 @@ Read it aloud once more before you record.
 
 For every finding, you can keep your line, take the suggestion, or write your own. The check never changes your script. To make the changes, either:
 
-- open `script.txt` and edit the lines yourself, or
+- open `script.md` and edit the lines yourself, or
 - go back to the chat that wrote the script and say "change these lines", naming each one.
 
 ### If you get stuck
@@ -261,13 +261,24 @@ Claude changes only the lines you named, shows before and after, and gives the n
 
 ## Step 5: Record
 
-### Set up
+Record on your laptop or your phone, whichever you like. Find a spot away from the other pairs first.
+
+### Set up on your phone
 
 1. Prop your phone at eye level. Decide upright or sideways, and keep it the same for every take.
 2. Put your laptop, with the script open, directly behind the phone. Your eyes stay close to the lens while you read.
-3. Face a window or a light, so the light is on your face.
-4. Plug in earbuds with a mic if you have them.
-5. Have your partner sit right beside the phone. They're your audience.
+
+### Set up on your laptop
+
+1. Open your laptop's camera app and switch it to video. On a Mac, open Photo Booth, or QuickTime Player and choose File > New Movie Recording. On Windows, open the Camera app.
+2. Raise the laptop on a few books so the camera is at eye level.
+3. Make the script window small and move it to the top of the screen, right under the camera. Your eyes stay close to the lens while you read.
+
+### Either way
+
+1. Face a window or a light, so the light is on your face.
+2. Plug in earbuds with a mic if you have them.
+3. Have your partner sit right beside the camera. They're your audience.
 
 ### Record
 
@@ -278,34 +289,34 @@ Claude changes only the lines you named, shows before and after, and gives the n
 
 ### What you should see
 
-One short clip per take in your phone's photos, plus a full run if you tried one. The clips for each take count as your finished piece. Joining them is Part 2.
+One short clip per take, plus a full run if you tried one. On a phone they're in your photos. On a laptop, save each clip into your video's folder. The clips for each take count as your finished piece. Joining them is Part 2.
 
 ### If you get stuck
 
 - **The room is noisy.** Hold the earbud mic close to your mouth and face a wall.
-- **Your phone is out of space.** Delete a few old videos you've already saved somewhere else, or record on your partner's phone and have them send you the clips.
+- **Your phone is out of space.** Record on your laptop instead. Or delete a few old videos you've already saved somewhere else.
 - **Nerves.** Record Take 1 three times and keep the best. Your first try is usually the stiffest one.
 
 ## What you have now
 
-- [ ] `voice.txt` in your My Videos folder
-- [ ] `answers.txt` in your video's folder
-- [ ] `brief.txt` in your video's folder
-- [ ] `script.txt` in your video's folder
-- [ ] `check.txt` in your video's folder, if you got to the check
-- [ ] One clip per take on your phone
-- [ ] One full run on your phone, if you tried one
+- [ ] `voice.md` in your My Videos folder
+- [ ] `answers.md` in your video's folder
+- [ ] `brief.md` in your video's folder
+- [ ] `script.md` in your video's folder
+- [ ] `check.md` in your video's folder, if you got to the check
+- [ ] One clip per take, on your phone or your laptop
+- [ ] One full run, if you tried one
 
 # Part 2: Finish and post
 
 Do this at home when you have about 30 minutes. Use the free video editor already on your phone or computer. You don't need to buy anything.
 
-1. **Gather your clips.** Keep them on your phone, or move them to your computer if you'd rather edit on a bigger screen.
-2. **Join your takes.** Open your video editor, start a new project, and add the clips in order: Take 1, Take 2 and so on. Use `script.txt` as your list. If your full run came out well, you can use that one clip instead.
-3. **Trim the start and end.** Cut the second before you start talking and the moment you reach for the phone at the end. Do this for every clip, so the takes flow into each other.
-4. **Add captions.** Captions let people follow along with the sound off. If your editor can make captions for you, check every word against `script.txt`, especially your business name and any local place names. If it can't, type them in. Your script is already the caption text.
+1. **Gather your clips.** Keep them where you recorded them, or move phone clips to your computer if you'd rather edit on a bigger screen.
+2. **Join your takes.** Open your video editor, start a new project, and add the clips in order: Take 1, Take 2 and so on. Use `script.md` as your list. If your full run came out well, you can use that one clip instead.
+3. **Trim the start and end.** Cut the second before you start talking and the moment you reach for the camera at the end. Do this for every clip, so the takes flow into each other.
+4. **Add captions.** Captions let people follow along with the sound off. If your editor can make captions for you, check every word against `script.md`, especially your business name and any local place names. If it can't, type them in. Your script is already the caption text.
 5. **Export.** Save the finished video at the highest quality your editor offers. Watch it once all the way through on your phone before you post.
-6. **Post.** Put it where your customers already see you. In the post text, write one or two sentences in your own words about what to do after watching. The "What to do after" part of `brief.txt` is a good start.
+6. **Post.** Put it where your customers already see you. In the post text, write one or two sentences in your own words about what to do after watching. The "What to do after" part of `brief.md` is a good start.
 
 Kyle's own process does this part (editing, captions and uploading) with Claude Code, the version of Claude that works with files on your computer. That's beyond today's session.
 
@@ -324,7 +335,7 @@ Edit and post when you have time, using Part 2.
 
 ### Why it gets easier each week
 
-Every time you say "capture my story", Claude adds your newest answers to `voice.txt` and updates its notes on how you talk. It keeps your newest five sets of answers, so the file stays short and keeps up with how you talk now. Your "never say" words carry over too, and you can add to them each time.
+Every time you say "capture my story", Claude adds your newest answers to `voice.md` and updates its notes on how you talk. It keeps your newest five sets of answers, so the file stays short and keeps up with how you talk now. Your "never say" words carry over too, and you can add to them each time.
 
 The more you talk, the more of your voice Claude has to work with. Keep a note on your phone of the questions customers ask you. That's your list of topics for the next few months.
 
