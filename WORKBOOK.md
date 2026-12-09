@@ -44,7 +44,8 @@ You'll work with a partner. One of you talks while dictation types into Claude, 
 6. When you finish an answer, stop dictation and press send. Don't tidy it up first.
 7. Type your answer to the last question, the words you'd never say.
 8. Check what Claude shows you, and answer its question.
-9. Swap, and your partner takes a turn.
+9. Answer three quick questions about how you talk, out loud. These build your Voice DNA. Short on time? Say "later".
+10. Swap, and your partner takes a turn.
 
 ### What you say to Claude
 
@@ -62,6 +63,18 @@ Read these now so you can think ahead.
 4. If a customer walked up right now, how would you start? Say it the way you'd say it.
 
 Then one question you can type: What are 2 or 3 words or phrases you'd never say to a customer?
+
+### Three more for your Voice DNA
+
+After your files are saved, Claude asks three quick ones. It asks them the first time only.
+
+1. What do you believe about your work that most people in your line of work get wrong?
+2. What's a phrase you catch yourself saying all the time?
+3. How do you usually end a conversation with a customer?
+
+Your answers go into `voice.md`, word for word. That file is your Voice DNA: how you talk, in your own words. Every later video starts from it.
+
+### Tips
 
 Long, messy answers work best. Leave in the "um"s and the restarts. Claude saves your answers exactly as you said them, because they're the sample of how you really talk. For question 2, tell one real time, with the detail only you would know, like what you saw when you walked in and what the customer said.
 
@@ -99,7 +112,7 @@ Are these your words and your order?
 
 If they're your words, say yes. If anything is off, say what to change. Claude saves nothing until you say yes.
 
-Then it saves two files in a new folder for this video, `answers.md` and `brief.md`, and adds your answers to `voice.md` in My Videos.
+Then it saves two files in a new folder for this video, `answers.md` and `brief.md`, and adds your answers to `voice.md`, your Voice DNA, in My Videos.
 
 ### If you get stuck
 
@@ -303,7 +316,7 @@ One short clip per take, plus a full run if you tried one. On a phone they're in
 
 ## What you have now
 
-- [ ] `voice.md` in your My Videos folder
+- [ ] `voice.md`, your Voice DNA, in your My Videos folder
 - [ ] `answers.md` in your video's folder
 - [ ] `brief.md` in your video's folder
 - [ ] `script.md` in your video's folder

@@ -1,3 +1,5 @@
+# My Voice DNA
+
 ## How I talk
 
 - Starts with "so" or "yeah so" and keeps going: "Yeah so last August, there's this lady up in north Phoenix"
@@ -10,6 +12,22 @@
 ## Words I never say
 
 algae bloom, chemical imbalance, crystal clear
+
+## In my own words
+
+PLACEHOLDER: these answers were written for the example, not dictated.
+
+### What do you believe about your work that most people in your line of work get wrong?
+
+Honestly, a lot of pool guys want you to think it's complicated so you keep calling. Most of it's not. I'd rather show you the two things to check and then you call me when it's actually a problem.
+
+### What's a phrase you catch yourself saying all the time?
+
+Uh, "that's it." I say that a lot. And "no big deal." My wife makes fun of me for it.
+
+### How do you usually end a conversation with a customer?
+
+I just go, alright, see you Tuesday. Or, call me if it does anything weird.
 
 ## Newest answers
 
