@@ -31,7 +31,7 @@ My Videos/
     edit/       what this step makes
 ```
 
-The current video is the folder inside My Videos with the newest date. Tell them its name and how many clips are in its `takes` folder, and ask "Is this the one?" Never make a new video folder. If there's no My Videos folder or no video folder yet, say: "Let's plan the video first. Say 'plan my video'." If `takes` is empty, say: "Put your clips in the takes folder first. 'record my video' shows how."
+The current video is the folder inside My Videos with the newest date. Tell them its name and how many clips are in its `takes` folder, and ask "Is this the one?" Never make a new video folder. If there's no My Videos folder or no video folder yet, say: "Let's plan the video first. Say 'plan my video'." If `takes` is empty, say: "Put your clips in the takes folder first. 'record my video' shows how." Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, use those as `1-brief.md`, `1-brief.md`, `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
 
 The two rules editing follows, from "record my video":
 
@@ -44,13 +44,13 @@ Clips are used in order of their file names, which is the order they were record
 
 If you can run commands on their computer (for example in Claude Code or Cowork), check, in this order, and stop at the first that works:
 
-1. `uv --version`. If it works, the editing programs run with `uv run --with faster-whisper --with imageio-ffmpeg python`.
+1. `uv --version`. If it works, ask once: "The first edit downloads about 150 MB of free editing programs. OK?" On yes, the editing programs run with `uv run --with faster-whisper --with imageio-ffmpeg python`.
 2. `python3 -m pip --version` (on Windows, `python -m pip --version`). If it works, ask before installing: "Editing needs two free programs, about 150 MB. Install them?" On yes: `python3 -m pip install faster-whisper imageio-ffmpeg`, then run with `python3`.
 3. Neither: offer uv. "One small free installer, no password needed. Want me to run it?" On a Mac or Linux: `curl -LsSf https://astral.sh/uv/install.sh | sh`. On Windows, in PowerShell: `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`. Then use option 1.
 
 If any install fails twice, or you can't run commands at all, or they'd rather not install anything, use Path 2. Say: "I'll give you a cut list and the exact clicks for a free editor instead."
 
-The first run downloads a speech-to-text model of about 150 MB from the internet. If that download is blocked, use Path 2.
+That 150 MB includes a speech-to-text model, downloaded once. If the download is blocked, use Path 2.
 
 ## Path 1: Automatic
 
@@ -111,12 +111,12 @@ def words(path, model):
 
 
 def keep_ranges(ws, length):
-    # Drop everything up to and including the last "cut, again".
+    # Drop everything up to and including the last "cut, again" (the two words side by side).
     clean = [re.sub(r"[^a-z]", "", w["w"].lower()) for w in ws]
     start = 0
     for i in range(len(clean) - 1):
-        if clean[i] == "cut" and "again" in clean[i + 1:i + 3]:
-            start = i + 1 + clean[i + 1:i + 3].index("again") + 1
+        if clean[i] == "cut" and clean[i + 1] == "again":
+            start = i + 2
     ws = ws[start:]
     if not ws:
         return [], "dropped: it ends with 'cut, again'" if start else "dropped: no talking found"
@@ -127,7 +127,7 @@ def keep_ranges(ws, length):
             ranges.append([a, round(prev["e"] + KEEP / 2, 2)])
             a = round(nxt["s"] - KEEP / 2, 2)
             note.append(f"a {gap:.1f} second pause after \"{prev['w']}\"")
-    ranges.append([a, min(ws[-1]["e"] + 0.3, length)])
+    ranges.append([a, min(ws[-1]["e"] + 0.3, length or ws[-1]["e"] + 0.3)])
     why = []
     if start:
         why.append("removed a flubbed start, up to 'cut, again'")
@@ -137,7 +137,10 @@ def keep_ranges(ws, length):
 
 def duration(path):
     out = subprocess.run([ffmpeg(), "-i", str(path)], capture_output=True, text=True).stderr
-    h, m, s = re.search(r"Duration: (\d+):(\d+):([\d.]+)", out).groups()
+    found = re.search(r"Duration: (\d+):(\d+):([\d.]+)", out)
+    if not found:  # some clips don't say how long they are; the last word's end is used instead
+        return None
+    h, m, s = found.groups()
     return int(h) * 3600 + int(m) * 60 + float(s)
 
 
@@ -149,7 +152,9 @@ def srt_time(t):
 def plan(video_dir, model):
     takes, edit = video_dir / "takes", video_dir / "edit"
     edit.mkdir(exist_ok=True)
-    clips = sorted(p for p in takes.iterdir() if p.suffix.lower() in VIDEO)
+    # "Movie 2" before "Movie 10": compare the numbers in names as numbers
+    clips = sorted((p for p in takes.iterdir() if p.suffix.lower() in VIDEO),
+                   key=lambda p: [int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", p.name)])
     plan, lines, total = [], ["# Transcript", ""], 0.0
     for c in clips:
         ws = words(c, model)
@@ -165,10 +170,7 @@ def plan(video_dir, model):
     print("\n".join(summary))
 
 
-def render(video_dir, model):
-    edit = video_dir / "edit"
-    plan = json.loads((edit / "cuts.json").read_text())
-    tmp = Path(tempfile.mkdtemp())
+def join(video_dir, plan, tmp):
     parts = []
     for p in plan:
         for a, b in p["keep"]:
@@ -179,8 +181,16 @@ def render(video_dir, model):
                 "-c:a", "aac", "-ar", "48000", "-ac", "2", str(out))
             parts.append(out)
     (tmp / "list.txt").write_text("".join(f"file '{p}'\n" for p in parts))
+    run("-f", "concat", "-safe", "0", "-i", str(tmp / "list.txt"), "-c", "copy", "-movflags", "+faststart",
+        str(video_dir / "edit" / "edited.mp4"))
+
+
+def render(video_dir, model):
+    edit = video_dir / "edit"
+    plan = json.loads((edit / "cuts.json").read_text())
+    with tempfile.TemporaryDirectory() as t:  # the pieces are deleted when the video is made
+        join(video_dir, plan, Path(t))
     final = edit / "edited.mp4"
-    run("-f", "concat", "-safe", "0", "-i", str(tmp / "list.txt"), "-c", "copy", "-movflags", "+faststart", str(final))
     ws, cues, cur = words(final, model), [], []
     for w in ws:  # short caption lines, about 6 words, read easily on a phone
         cur.append(w)

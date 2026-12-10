@@ -24,7 +24,7 @@ My Videos/
     takes/  edit/
 ```
 
-The current video is the folder inside My Videos with the newest date. Tell them its name before you save. Only "plan my video" makes a video folder; if there's none, say: "Let's plan it first. Say 'plan my video'."
+The current video is the folder inside My Videos with the newest date. Tell them its name before you save. Only "plan my video" makes a video folder; if there's none, say: "Let's plan it first. Say 'plan my video'." Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, use those as `1-brief.md`, `1-brief.md`, `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
 
 ## What you need
 
@@ -44,7 +44,7 @@ Show the narrative structure as short bullets and write no script yet:
 
 Then say, on its own line: "Want me to read this out loud so you can hear the shape?"
 
-- If yes and you can run commands on a Mac, read it with `say -r 165 "..."`. On Windows, use PowerShell: `Add-Type -AssemblyName System.Speech; (New-Object System.Speech.Synthesis.SpeechSynthesizer).Speak("...")`.
+- If yes and you can run commands, save the outline as plain text in a temporary file (not in their folder), then read the file aloud. On a Mac: `say -r 165 -f "<that file>"`. On Windows, in PowerShell: `Add-Type -AssemblyName System.Speech; (New-Object System.Speech.Synthesis.SpeechSynthesizer).Speak([IO.File]::ReadAllText("<that file>"))`. Reading from a file keeps quotes and symbols in their words from breaking the command.
 - If you can't, say: "I can't play sound from here. Read it out loud yourself, or have someone read it to you. If your app has a read-aloud button under my message, that works too."
 
 Reason: an outline that sounds right out loud turns into a video that flows.

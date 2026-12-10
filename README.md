@@ -41,6 +41,7 @@ Cowork is a tab in the Claude desktop app where Claude can open and save files i
 
 Good to know:
 
+- Already added an older version? Go to **Customize** > **Plugins**, open the script-to-screen marketplace, and choose **Check for updates**. In Claude Code, type `/plugin marketplace update script-to-screen`. The nine step names replace the old ones.
 - Saving files straight into your My Videos folder works in Cowork (which needs a paid Claude plan) and in Claude Code. In regular chat, Claude shows each file and you save it yourself. Every step works either way.
 - If Claude doesn't react to "set up my studio", type `/` and pick **set-up-my-studio** from the list. If it isn't there, open **Settings** > **Capabilities** and turn on **Code execution and file creation**.
 - If you sign in with a company Claude account, your company may block adding a marketplace. Use a personal account instead.

@@ -117,10 +117,11 @@ Question 7 can't be skipped. Every later step keeps those words out of your scri
 Something like this, from a made-up one-truck pool service in Phoenix:
 
 ```
-What your videos are for: "They know the two or three things to check
-themselves, so they're not scared of it anymore."
-Who they're for: "Homeowners here in the valley who have a pool and kind of
-panic every time it does something weird."
+What your videos are for: "Honestly I just want people to stop panicking
+about their pool."
+What you want people to think of: "That I'm the honest one."
+Who they're for: "mostly people who just bought the house and the pool came
+with it."
 How you talk:
 - Tells stories in the present tense: "I get there Tuesday, that's her day"
 - Says "I mean" right before the strong part: "I mean it was pea soup"

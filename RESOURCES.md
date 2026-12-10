@@ -75,7 +75,7 @@ Start with the easy ones. Everything I mark "needs code" is what I run for my ow
 
 - [YouTube Studio](https://studio.youtube.com). Kyle uses. Easy. Where you upload, set the title, description and thumbnail, and see how videos do.
 - YouTube app on your phone. Others use. Easy. Tap +, then Upload a video.
-- [Claude in Chrome](https://claude.ai/chrome). Others use. Easy. Anthropic's extension for the Chrome browser, on paid Claude plans. "publish my video" uses it to click through your YouTube Studio settings with you watching.
+- [Claude in Chrome](https://claude.ai/chrome). Kyle uses. Easy. Anthropic's extension for the Chrome browser, on paid Claude plans. "publish my video" uses it to click through your YouTube Studio settings with you watching.
 - "publish my video". This workshop. Easy. This workshop's step that writes your title, description, tags and thumbnail plan in your voice.
 
 ## Sharing: "share my video"

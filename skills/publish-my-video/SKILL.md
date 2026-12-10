@@ -24,11 +24,11 @@ My Videos/
     takes/  edit/
 ```
 
-The current video is the folder inside My Videos with the newest date. Tell them its name. Never make a new video folder.
+The current video is the folder inside My Videos with the newest date. Tell them its name. Never make a new video folder. Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, use those as `1-brief.md`, `1-brief.md`, `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
 
 ## What you need
 
-- What the video actually says: `edit/transcript.md` if it's there, otherwise 2-script.md. If they went off script, ask them to tell you what changed. Never invent what the video says.
+- What the video actually says: `edit/captions.srt` if it's there (the words of the finished video), otherwise 2-script.md. If they went off script, ask them to tell you what changed. Never invent what the video says.
 - 1-brief.md: the topic, who it's for, the opening line, the ask, and "What people ask" (the words people search for).
 - voice.md: how they talk and the words they never say.
 - `edit/captions.srt`, if it's there, to upload.
@@ -55,13 +55,14 @@ Show these and ask which title they want. Change only what they name.
 
 Give these steps, one or two at a time:
 
-1. Go to studio.youtube.com, sign in, and click Create, then Upload videos. (On a phone: the YouTube app, tap +, then Upload a video.)
-2. Choose `edit/edited.mp4`. If YouTube asks, it's not made for kids.
-3. Paste the title and description. Tags are under Show more.
-4. Thumbnail: upload the image. If YouTube won't let you, verify the channel first at youtube.com/verify (a text message code); it's free.
-5. Captions: under Subtitles, choose Upload file, With timing, and pick `edit/captions.srt`. If there's no captions file, YouTube makes captions on its own within a few hours; check them once for names.
-6. End screen and cards: see Step 3.
-7. Visibility: Unlisted to share it with a few people first, or Public when ready. Then Save or Publish.
+1. No channel yet? Sign in at youtube.com with a Google account (Gmail works), click your picture at the top right, and choose Create a channel. It's free and takes a minute. Use your business name.
+2. Go to studio.youtube.com, sign in, and click Create, then Upload videos. (On a phone: the YouTube app, tap +, then Upload a video.)
+3. Choose `edit/edited-with-captions.mp4` if they want the captions burned in, or `edit/edited.mp4` if they'll upload the captions file in step 6. YouTube asks if the video is made for kids: that's their legal call, so ask them. Most business videos are not; a video made for children is.
+4. Paste the title and description. Tags are under Show more.
+5. Thumbnail: upload the image. If YouTube won't let you, verify the channel first at youtube.com/verify (a text message code); it's free.
+6. Captions: under Subtitles, choose Upload file, With timing, and pick `edit/captions.srt`. If there's no captions file, YouTube makes captions on its own within a few hours; check them once for names.
+7. End screen and cards: see Step 3.
+8. Visibility: Unlisted to share it with a few people first, or Public when ready. Then Save or Publish.
 
 If they recorded upright and the video is under 3 minutes, YouTube treats it as a Short: there are no end screens or cards on Shorts, so skip those.
 
