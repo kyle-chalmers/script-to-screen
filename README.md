@@ -10,6 +10,7 @@ One folder on your computer, with one folder inside it per video:
 My Videos/
   voice.md                  how you talk and what you stand for, in your own words
   RESOURCES.md              a copy of the tools list (optional)
+  studio.md                 what your computer can do: "Editing: automatic" or "Editing: guided"
   2026-12-11 green pool after a storm/
     1-brief.md              the plan: your opening line, your real story, the order you'll tell it
     2-script.md             the script, in short numbered takes
@@ -102,7 +103,7 @@ Every step starts one of two ways:
 
 Setup, once:
 
-1. **set up my studio**: Claude makes your My Videos folder, asks what you'll record on and what you already have, and offers the free tools later steps use, one at a time, only on your yes.
+1. **set up my studio**: Claude makes your My Videos folder, asks what you'll record on and what you already have, and offers the free tools later steps use, one at a time, only on your yes. Then it checks a short test clip and saves `studio.md`: "Editing: automatic" or "Editing: guided".
 2. **build my voice**: you paste a few emails or posts and answer seven questions out loud. Claude saves `voice.md`: your mission, who your videos are for, how you talk and the words you never say.
 
 Pre-production, for each video:
@@ -118,7 +119,7 @@ Production:
 Post-production:
 
 7. **edit my video**: if your computer can run the editing programs, Claude cuts your takes into one video with captions and saves them in `edit/`. If not, it gives you a cut list with times and the clicks for a free editor like CapCut or iMovie.
-8. **publish my video**: three title options, a description, tags, thumbnail text and a description to paste into an image tool, plus the upload steps and a once-only YouTube settings checklist. It saves `4-publish.md`.
+8. **publish my video**: three title options, a description, tags, thumbnail text and a description to paste into an image tool, It saves `4-publish.md` and asks whether to upload now or later, then gives the upload steps and the YouTube settings: some set once, some checked on every video.
 
 Sharing:
 

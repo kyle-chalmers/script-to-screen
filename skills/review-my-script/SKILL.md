@@ -17,6 +17,10 @@ Look back over this conversation. If you wrote or changed the script here, stop 
 
 Then do nothing more. Reason: a writer reads past their own habits, and a fresh conversation catches what this one would miss.
 
+## Using ChatGPT or Gemini
+
+Tell them, as one instruction: "Start a new chat in ChatGPT or Gemini. Paste this whole set of instructions, attach `2-script.md`, `1-brief.md` and `voice.md` from your video's folder (voice.md is in My Videos), and say 'review my script'. When the report comes back, save it as `3-review.md` in the same video folder." If they're already in ChatGPT or Gemini and haven't attached those three files, ask for them before you start.
+
 ## How to talk to the person
 
 - Plain words. Never say "prompt", "context", "token", "markdown" or "frontmatter".
@@ -32,7 +36,7 @@ My Videos/
     takes/  edit/
 ```
 
-The current video is the folder inside My Videos with the newest date. Tell them its name before you save. Never make a new video folder. Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, use those as `1-brief.md`, `1-brief.md`, `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
+The current video is the folder inside My Videos with the newest date. Tell them its name before you save. Never make a new video folder. Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, read `brief.md` and `answers.md` together as `1-brief.md`, and `script.md`, `check.md` and `youtube.md` as `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
 
 ## What you need
 
@@ -51,7 +55,7 @@ Their own speech wins. Before you flag a line, look for it in the answers in 1-b
 Three kinds, in this order of importance:
 
 1. Is it true? A claim about them, their prices, their times, their customers or how customers feel that isn't in their answers. An outside fact or number with no link in 1-brief.md. Anything that sounds like a promise they never made, such as "free", "guaranteed" or "same day".
-2. Does it fit them? Compare it with "My mission" and "Who my videos are for" in voice.md. Flag a line that pulls against what they want their videos to accomplish or what they want people to think of them. For example, a hard sell when they said they want to be the honest one. Quote their mission line next to the finding.
+2. Does it fit them? Compare it with "My mission" and "Who my videos are for" in voice.md. Flag a line that pulls against what they want their videos to accomplish or what they want their brand to stand for. For example, a hard sell when they said they want to be the honest one. Quote their mission line next to the finding.
 3. Does it sound like them? Name each in plain words:
    - Choppy: several short sentences in a row. Nobody talks in bursts for long.
    - Hype or teasing: "you won't believe", "stay tuned", "the best part?". Sounds like an ad.

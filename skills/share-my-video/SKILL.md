@@ -23,7 +23,7 @@ My Videos/
     takes/  edit/
 ```
 
-The current video is the folder inside My Videos with the newest date. Tell them its name. Never make a new video folder. Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, use those as `1-brief.md`, `1-brief.md`, `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
+The current video is the folder inside My Videos with the newest date. Tell them its name. Never make a new video folder. Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, read `brief.md` and `answers.md` together as `1-brief.md`, and `script.md`, `check.md` and `youtube.md` as `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
 
 ## What you need
 
@@ -62,7 +62,7 @@ Show the posts and ask what to change. Change only what they name.
 
 A post with a picture gets noticed. Pick a moment from the video: their face mid-sentence on the real moment, or the thing they're showing.
 
-If you can run commands and `edit/edited.mp4` is there, offer to make them. Find the moment's time in `edit/captions.srt` (it matches the finished video; `edit/transcript.md` has the raw clips' times, so don't use it here), then, with ffmpeg (or the one from imageio-ffmpeg, run with `uv run --with imageio-ffmpeg`):
+If you can run commands and `edit/edited.mp4` is there, offer to make them. Find the moment's time in `edit/captions.srt` if it's there (it matches the finished video; `edit/transcript.md` has the raw clips' times, so don't use it here). If there's no captions file, ask them to play the video and tell you the minute and second of the moment. Then, then, with ffmpeg (or the one from imageio-ffmpeg, run with `uv run --with imageio-ffmpeg`):
 
 - A still: `ffmpeg -ss 12 -i edited.mp4 -frames:v 1 share-still.jpg`
 - A short GIF, about 4 seconds, small enough to post: `ffmpeg -ss 12 -t 4 -i edited.mp4 -vf "fps=12,scale=720:-1:flags=lanczos,split[a][b];[a]palettegen[p];[b][p]paletteuse" share.gif`

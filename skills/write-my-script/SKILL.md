@@ -24,7 +24,7 @@ My Videos/
     takes/  edit/
 ```
 
-The current video is the folder inside My Videos with the newest date. Tell them its name before you save. Only "plan my video" makes a video folder; if there's none, say: "Let's plan it first. Say 'plan my video'." Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, use those as `1-brief.md`, `1-brief.md`, `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
+The current video is the folder inside My Videos with the newest date. Tell them its name before you save. Only "plan my video" makes a video folder; if there's none, say: "Let's plan it first. Say 'plan my video'." Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, read `brief.md` and `answers.md` together as `1-brief.md`, and `script.md`, `check.md` and `youtube.md` as `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
 
 ## What you need
 

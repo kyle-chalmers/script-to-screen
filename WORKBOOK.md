@@ -75,13 +75,15 @@ Claude asks where you want your **My Videos** folder (your Desktop or Documents 
 
 Then it offers tools, one at a time. For each, it says what it does, whether it's free, and asks "Want me to set it up?" Nothing installs without your yes. You can say "later" to any of them.
 
+Last, it asks you to drop any short video into My Videos (5 seconds from your phone is fine) and checks it can read it. It saves the answer in `studio.md`: "Editing: automatic" (Claude edits for you) or "Editing: guided" (Claude gives you a cut list and the clicks for a free editor). Both work. Remember which one you got.
+
 ### What you should see
 
 A short summary like this:
 
 ```
 Your My Videos folder is on your Desktop.
-This computer can edit your video for you; the editing programs are ready.
+Editing: automatic. I can read your test clip, so I can edit your video for you.
 Dictation is built in. Press the microphone key to use it.
 Thumbnails: you'll use ChatGPT or Canva when we get there.
 Next, say "build my voice".
@@ -102,7 +104,7 @@ Or type `/` and pick **build-my-voice**.
 1. Claude asks you to paste one to three things you've written or said. Paste them, or say "skip".
 2. Claude asks seven questions, one at a time. Answer out loud with dictation:
    1. What is the one big thing you want your videos to accomplish?
-   2. What do you want people to think of when they hear your name or your business?
+   2. What do you want your brand to stand for?
    3. Who are your videos for? Picture one customer you'd love more of.
    4. What do you believe about your work that most people in your line of work get wrong?
    5. What's a phrase you catch yourself saying all the time?
@@ -119,7 +121,7 @@ Something like this, from a made-up one-truck pool service in Phoenix:
 ```
 What your videos are for: "Honestly I just want people to stop panicking
 about their pool."
-What you want people to think of: "That I'm the honest one."
+What you stand for: "Being the honest one."
 Who they're for: "mostly people who just bought the house and the pool came
 with it."
 How you talk:
@@ -239,7 +241,7 @@ You can also open `2-script.md` in a text editor (right-click the file and choos
 
 The chat that wrote your script reads right past its own habits, the same way it's hard to proofread your own email. A brand-new chat reads it cold and catches what the first one missed.
 
-1. Open a new chat (in Cowork, start a new task), or open a different AI like ChatGPT or Gemini with the review skill pasted in.
+1. Open a new chat (in Cowork, start a new task). Or, in ChatGPT or Gemini: start a new chat, paste the whole review-my-script skill, attach `2-script.md`, `1-brief.md` and `voice.md`, and save the answer as `3-review.md` in your video folder.
 2. Type:
 
    ```
@@ -341,13 +343,16 @@ Claude shows the outline, then Take 1 by itself. Read it through once, record it
 
 ### Step 7: Save the clips
 
+Leave 10 minutes for this step. In a workshop, everyone is called back 10 minutes before recording time ends to do it together.
+
 All clips for this video go in the `takes` folder inside your video's folder. Don't rename them; editing uses them in the order you recorded them.
 
 - **Laptop**: save each recording straight into `takes`.
-- **iPhone to Mac**: select the clips in Photos and AirDrop them to the Mac, then move them into `takes`.
-- **Android or Windows**: plug the phone in with its cable and copy the clips, or upload them to Google Drive or OneDrive and download them into `takes`.
+- **AirDrop (iPhone to Mac)**: select the clips in Photos, tap Share, then AirDrop, and pick the Mac. They land in Downloads; move them into `takes`.
+- **A cable (any phone)**: plug the phone in and copy the clips into `takes` (on a Mac, an iPhone's clips show up in the Image Capture app).
+- **A cloud folder (any phone)**: upload the clips to iCloud Drive, Google Drive or OneDrive, then download them into `takes`. Choose the original or full size.
 
-Leave out clips you don't want, like the ten-second test.
+Leave out clips you don't want, like the ten-second test. Then open `takes` and play one clip from there, start to finish, with sound. If it won't play, copy it again.
 
 ### What you should see
 
@@ -419,10 +424,10 @@ publish my video
 
 Or type `/` and pick **publish-my-video**.
 
-1. Claude writes three title options, a description, tags and the text for your thumbnail, in your voice. It asks which title you want.
+1. Claude writes three title options, a description, tags and the text for your thumbnail, in your voice. It asks which title you want, saves everything in `4-publish.md`, and asks whether to upload now or later. Uploading today is optional; say "publish my video" again whenever you're ready.
 2. Claude writes a thumbnail description ready to paste into an image tool like ChatGPT, Google Gemini or Canva. Claude can't draw pictures itself. Attach your photo when you paste it, and check every letter in the picture; image tools sometimes get small text wrong. If it does, make the picture without text and add the words in Canva.
 3. Claude walks you through the upload, one or two steps at a time: studio.youtube.com, Create, Upload videos, then the title, description, tags, thumbnail and captions file.
-4. Claude offers the once-only YouTube settings: channel basics, upload defaults, an end screen, cards and playlists. They take about 15 minutes once, and every later video benefits. Skip the ones you've done.
+4. Claude offers the YouTube settings. Set once: channel basics and upload defaults (about 10 minutes; upload defaults only fill in uploads from a computer's browser, not the phone app). Check on every video: the end screen, cards and a playlist, because YouTube sets those one video at a time.
 5. Choose Unlisted (a few people with the link) or Public (everyone), and publish.
 
 If Claude in Chrome (a Chrome extension from Anthropic on paid Claude plans) is connected, Claude can do the YouTube Studio clicks with you watching. It describes each change first and asks before anything that saves or publishes. Without it, Claude gives you the clicks to do yourself.

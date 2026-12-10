@@ -6,9 +6,9 @@
 
 Honestly I just want people to stop panicking about their pool. Like, if somebody watches one of these and goes out and checks the timer themselves and it's fine, that's a win, I don't need a call out of it. And then when it's actually a problem, they already know me, so they call me.
 
-### What do you want people to think of when they hear your name or your business?
+### What do you want your brand to stand for?
 
-That I'm the honest one. I mean, I'm not gonna sell you a new pump when you need a new basket. Just the guy who shows up on Tuesday and tells you straight.
+Being the honest one. I mean, I'm not gonna sell you a new pump when you need a new basket. Just the guy who shows up on Tuesday and tells you straight.
 
 ## Who my videos are for
 

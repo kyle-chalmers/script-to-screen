@@ -31,7 +31,7 @@ My Videos/
     edit/       what this step makes
 ```
 
-The current video is the folder inside My Videos with the newest date. Tell them its name and how many clips are in its `takes` folder, and ask "Is this the one?" Never make a new video folder. If there's no My Videos folder or no video folder yet, say: "Let's plan the video first. Say 'plan my video'." If `takes` is empty, say: "Put your clips in the takes folder first. 'record my video' shows how." Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, use those as `1-brief.md`, `1-brief.md`, `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
+The current video is the folder inside My Videos with the newest date. Tell them its name and how many clips are in its `takes` folder, and ask "Is this the one?" Never make a new video folder. If there's no My Videos folder or no video folder yet, say: "Let's plan the video first. Say 'plan my video'." If `takes` is empty, say: "Put your clips in the takes folder first. 'record my video' shows how." Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, read `brief.md` and `answers.md` together as `1-brief.md`, and `script.md`, `check.md` and `youtube.md` as `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
 
 The two rules editing follows, from "record my video":
 
@@ -42,15 +42,17 @@ Clips are used in order of their file names, which is the order they were record
 
 ## Step 1: Pick the path
 
+If My Videos has a `studio.md`, read its `Editing:` line first. "Editing: guided" means the computer check failed at setup: say so, and go to Path 2 unless they want to try the automatic way again. "Editing: automatic" means the checks below should pass.
+
 If you can run commands on their computer (for example in Claude Code or Cowork), check, in this order, and stop at the first that works:
 
-1. `uv --version`. If it works, ask once: "The first edit downloads about 150 MB of free editing programs. OK?" On yes, the editing programs run with `uv run --with faster-whisper --with imageio-ffmpeg python`.
-2. `python3 -m pip --version` (on Windows, `python -m pip --version`). If it works, ask before installing: "Editing needs two free programs, about 150 MB. Install them?" On yes: `python3 -m pip install faster-whisper imageio-ffmpeg`, then run with `python3`.
+1. `uv --version`. If it works, ask once: "The first edit downloads about 250 MB of free editing programs. OK?" On yes, the editing programs run with `uv run --with faster-whisper --with imageio-ffmpeg python`.
+2. `python3 -m pip --version` (on Windows, `python -m pip --version`). If it works, ask before installing: "Editing needs two free programs, about 250 MB. Install them?" On yes: `python3 -m pip install faster-whisper imageio-ffmpeg`, then run with `python3`.
 3. Neither: offer uv. "One small free installer, no password needed. Want me to run it?" On a Mac or Linux: `curl -LsSf https://astral.sh/uv/install.sh | sh`. On Windows, in PowerShell: `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`. Then use option 1.
 
 If any install fails twice, or you can't run commands at all, or they'd rather not install anything, use Path 2. Say: "I'll give you a cut list and the exact clicks for a free editor instead."
 
-That 150 MB includes a speech-to-text model, downloaded once. If the download is blocked, use Path 2.
+That 250 MB includes a speech-to-text model, downloaded once. If the download is blocked, use Path 2.
 
 ## Path 1: Automatic
 
@@ -154,7 +156,7 @@ def plan(video_dir, model):
     edit.mkdir(exist_ok=True)
     # "Movie 2" before "Movie 10": compare the numbers in names as numbers
     clips = sorted((p for p in takes.iterdir() if p.suffix.lower() in VIDEO),
-                   key=lambda p: [int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", p.name)])
+                   key=lambda p: ([int(t) if t.isdigit() else t.lower() for t in re.split(r"(\d+)", p.name)], p.name))
     plan, lines, total = [], ["# Transcript", ""], 0.0
     for c in clips:
         ws = words(c, model)

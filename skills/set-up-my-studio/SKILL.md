@@ -24,6 +24,7 @@ Every step of Script to Screen uses this layout:
 My Videos/
   voice.md              how you talk, made by "build my voice"
   RESOURCES.md          a list of video tools (optional)
+  studio.md             what this computer can do, made at the end of this step
   2026-12-11 green pool after a storm/      one folder per video, date first
     1-brief.md  2-script.md  3-review.md  4-publish.md  5-share.md
     takes/              your recorded clips
@@ -65,7 +66,7 @@ Offer only the ones that fit. For each: say what it does in one line, whether it
 1. Video editing and captions (for "edit my video"). Two small programs: faster-whisper turns speech into text on their own computer, and imageio-ffmpeg cuts and joins video. Both free.
    - If `uv` works, nothing to install now: "edit my video" runs them with `uv run --with faster-whisper --with imageio-ffmpeg`.
    - If not, on a Mac or Linux install uv with `curl -LsSf https://astral.sh/uv/install.sh | sh`. On Windows, in PowerShell: `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`. Neither needs a password.
-   - Test it: `uv run --with faster-whisper --with imageio-ffmpeg python -c "import faster_whisper, imageio_ffmpeg; print('ready')"`. The first run downloads about 150 MB, so warn them it takes a minute or two.
+   - Test it: `uv run --with faster-whisper --with imageio-ffmpeg python -c "import faster_whisper, imageio_ffmpeg; print('ready')"`. This first run downloads about 100 MB of programs, and the first edit adds about 150 MB for the speech-to-text model, so warn them it takes a few minutes.
    - If uv won't install, try `pip install faster-whisper imageio-ffmpeg`. If that fails too, stop and say: "That's fine. Editing will give you step-by-step instructions for a free editor instead."
 2. Dictation, so they talk instead of type. Free and already built in: on a Mac, press the microphone key or choose Edit, then Start Dictation; on Windows, press the Windows key and H. For better results, Wispr Flow (wisprflow.ai) types what you say into any app; it has a free plan. It's an app they download and allow to use the mic; you can't install it for them, so give them the link and the steps.
 3. YouTube search terms, for titles people actually search. vidIQ (vidiq.com) shows what people search for on YouTube; free plan, works as a browser extension. If their Claude has a vidIQ connector available, mention they can turn it on in their settings.
@@ -75,10 +76,21 @@ Offer only the ones that fit. For each: say what it does in one line, whether it
 
 If an install fails, show the error in one plain line, don't retry more than once, and say what they can do instead. Never ask for or type a password for them; if a step needs one, they type it.
 
-## Step 5: Done
+## Step 5: Try a clip
+
+Ask: "Drop any short video into your My Videos folder, even 5 seconds from your phone. I'll check I can read it, so editing day has no surprises." Phone clips get there by AirDrop (iPhone to Mac), a cable, or a cloud folder like iCloud Drive, Google Drive or OneDrive.
+
+- If you can run commands and the editing programs from Step 4 work, read the clip: `uv run --with faster-whisper --with imageio-ffmpeg python -c "import imageio_ffmpeg, sys; print(imageio_ffmpeg.count_frames_and_secs(sys.argv[1]))" "<full path to the clip>"` (with `python3` instead of `uv run ...` if they installed with pip). If it prints numbers, it works: the result is "Editing: automatic". Say: "I can read your clip, so 'edit my video' can cut and caption it for you."
+- If the clip won't read, the programs didn't install, or you can't run commands, the result is "Editing: guided". Say: "Editing will give you a cut list and the exact clicks for a free editor. That works just as well."
+
+They can delete the test clip afterwards.
+
+Save `studio.md` in My Videos, a few plain lines: the result on its own line (`Editing: automatic` or `Editing: guided`), the system (Mac, Windows or Linux), what they record on, and which tools from Step 4 they set up. Tell them the result in those words, so they know which way their editing will go.
+
+## Step 6: Done
 
 Tell them in a few lines what's set up and what isn't, then: "Next, say 'build my voice'. It takes about 10 minutes and makes every script sound like you."
 
 ## If this chat can't run commands or save files
 
-Do Steps 1, 2 and 4 as instructions they follow themselves, and skip Step 3. Everything in Script to Screen still works: the later steps ask them to paste files and print what to save.
+Do Steps 1, 2 and 4 as instructions they follow themselves, and skip Step 3. Their editing is "Editing: guided"; print studio.md for them to save. Everything in Script to Screen still works: the later steps ask them to paste files and print what to save.

@@ -50,7 +50,7 @@ Reason: speaking keeps how they really talk, and typing turns people formal.
 Ask these one at a time, word for word:
 
 1. What is the one big thing you want your videos to accomplish?
-2. What do you want people to think of when they hear your name or your business?
+2. What do you want your brand to stand for?
 3. Who are your videos for? Picture one customer you'd love more of.
 4. What do you believe about your work that most people in your line of work get wrong?
 5. What's a phrase you catch yourself saying all the time?
@@ -66,7 +66,7 @@ Question 7 can't be skipped. If they try, say: "This one matters most. Every lat
 Show, quoted word for word:
 
 - "What your videos are for: ..." (answer 1)
-- "What you want people to think of: ..." (answer 2)
+- "What you stand for: ..." (answer 2)
 - "Who they're for: ..." (answer 3)
 - 4 to 6 notes on how they talk, each with a short quote from their samples or answers as proof, such as: starts sentences with "So": "So the big one this time of year..."
 

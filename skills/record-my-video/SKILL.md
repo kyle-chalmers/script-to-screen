@@ -24,7 +24,7 @@ My Videos/
     takes/  edit/
 ```
 
-The current video is the folder inside My Videos with the newest date. Tell them its name. Their clips go in its `takes` folder; make `takes` if it isn't there. Never make a new video folder; if there's none, say: "Let's plan it first. Say 'plan my video'." Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, use those as `1-brief.md`, `1-brief.md`, `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
+The current video is the folder inside My Videos with the newest date. Tell them its name. Their clips go in its `takes` folder; make `takes` if it isn't there. Never make a new video folder; if there's none, say: "Let's plan it first. Say 'plan my video'." Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, read `brief.md` and `answers.md` together as `1-brief.md`, and `script.md`, `check.md` and `youtube.md` as `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
 
 ## What you need
 
@@ -77,10 +77,13 @@ If they're stuck or nervous: "Just start. Record Take 1 three times and keep the
 All clips for this video go in the `takes` folder inside the video's folder. They don't need to be renamed; editing sorts them by name, which is the order you recorded them.
 
 - Laptop: save each recording straight into `takes`.
-- iPhone to Mac: select the clips in Photos and AirDrop them to the Mac, then move them into `takes`.
-- Android or Windows: plug the phone in with its cable and copy the clips, or upload them to Google Drive or OneDrive and download them into `takes`.
+- AirDrop (iPhone to Mac): select the clips in Photos, tap Share, then AirDrop, and pick the Mac. They land in Downloads; move them into `takes`.
+- A cable (any phone): plug the phone into the computer and copy the clips into `takes`. On a Mac, an iPhone's clips show up in the Image Capture app; on Windows, in File Explorer under the phone's name.
+- A cloud folder (any phone): upload the clips to iCloud Drive, Google Drive or OneDrive from the phone, then download them on the computer into `takes`. Choose the original or full size, not a smaller copy.
 
 Clips you don't want, like the ten-second test, can stay out of the folder.
+
+Then check: "Open the takes folder and play one clip from there, start to finish. Does it play, with sound?" If you can see their files, also list the clips in `takes` and their count. If a clip won't play, copy it again; a half-copied clip is the most common problem.
 
 Then the next step: "When your clips are in the takes folder, say 'edit my video'."
 
