@@ -18,7 +18,7 @@ why your pool turns green after a storm
 
 The morning after a storm, check that the time on the timer dial matches your phone, and turn it the way the little arrow points until it does. Pull the lid off the skimmer and dump the basket. If the pool is already green, don't add a bunch of chemicals; call me or your pool guy.
 
-## Order
+## Arc
 
 1. The opening line: you probably didn't do anything wrong
 2. The real moment: pea soup, and the timer off by four and a half hours

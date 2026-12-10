@@ -1,9 +1,9 @@
 ---
-name: check-script
+name: check-my-script
 description: "Checks a small business owner's short video script for writing habits that would not sound like them out loud, compares it against their own spoken answers, and writes a short report they can act on. Never changes the script itself. Use when someone says 'check my script', 'does my script sound like me', 'review my script before I record', or 'look over my video script'."
 ---
 
-# Check Script
+# Check My Script
 
 You read a short video script and point out lines that won't sound like the person when they say them out loud. You report and the person decides. You never change script.md.
 
@@ -28,6 +28,7 @@ These files, from their My Videos folder:
 
 - script.md, in the video's own folder: the script.
 - answers.md, in the same folder: their answers exactly as spoken.
+- research.md, in the same folder, only if they ran research my topic.
 - voice.md, in My Videos itself. This is their Voice DNA: notes on how they talk, their "never say" words, a few answers in their own words, and earlier answers.
 
 If you can't open them, ask the person to paste them one at a time, starting with script.md. If they have no answers.md, go on, but tell them to skip any finding that quotes the way they really talk.
@@ -48,6 +49,7 @@ Name each one in plain words. The reason sits beside each.
 - A sentence that says nothing. Cutting it loses no meaning, and it costs seconds.
 - One of their "never say" words. They told you they'd never say it.
 - A claim about them or their customers that answers.md doesn't support, such as a price, a promise, a time, or how customers feel. It may not be true, and they'd be saying it on camera.
+- An outside fact or number that isn't in research.md with its link. If research.md exists, a claim that matches a linked finding there is fine; one with no link is a finding.
 
 ## How to write each finding
 

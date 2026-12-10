@@ -1,5 +1,17 @@
 # My Voice DNA
 
+## My mission
+
+PLACEHOLDER: these answers were written for the example, not dictated.
+
+### Who are your videos for?
+
+Homeowners here in the valley who have a pool and kind of panic every time it does something weird. Mostly people who just bought the house and the pool came with it.
+
+### After a year of your videos, what's different for them?
+
+They know the two or three things to check themselves, so they're not scared of it anymore. And when it's actually a problem, they call me.
+
 ## How I talk
 
 - Starts with "so" or "yeah so" and keeps going: "Yeah so last August, there's this lady up in north Phoenix"

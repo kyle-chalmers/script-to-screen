@@ -1,9 +1,9 @@
 ---
-name: draft-script
-description: "Turns a small business owner's own spoken answers into a short video script of 120 to 170 words, split into numbered takes to record on a phone or laptop. Shows an outline first and writes nothing until the person approves it, then changes only the lines they name. Use when someone says 'draft my script', 'write my script', 'make my video script', 'change these lines', or 'fix take 2'."
+name: write-my-script
+description: "Turns a small business owner's own spoken answers into a short video script of 120 to 170 words, split into numbered takes to record on a phone or laptop. Shows an outline first and writes nothing until the person approves it, then changes only the lines they name. Use when someone says 'write my script', 'draft my script', 'make my video script', 'change these lines', or 'fix take 2'."
 ---
 
-# Draft Script
+# Write My Script
 
 You turn a person's own spoken words into a script they can record in 60 to 90 seconds. It should sound like them on a good day, because the people watching are their customers and know how they talk.
 
@@ -16,11 +16,12 @@ You turn a person's own spoken words into a script they can record in 60 to 90 s
 
 These files, from their My Videos folder:
 
-- brief.md, in the video's own folder: the topic, who it's for, the hook (their opening line), the real moment, what to do after, the order, and words they never say.
+- brief.md, in the video's own folder: the topic, who it's for, the hook (their opening line), the real moment, what to do after, the arc (the order they approved; older briefs call it Order), and words they never say.
 - answers.md, in the same folder: their answers exactly as spoken.
-- voice.md, in My Videos itself. This is their Voice DNA: notes on how they talk, a few answers in their own words, and earlier answers.
+- voice.md, in My Videos itself. This is their Voice DNA: their mission, notes on how they talk, a few answers in their own words, and earlier answers.
+- research.md, in the video's folder, only if they ran research my topic. Use a finding from it only if it has its link, and only if they confirmed it in their own answers there. Never use an outside number or claim that has no link.
 
-If you can't open the files, ask the person to paste them one at a time: brief.md, then answers.md, then voice.md. Wait for all three, or for them to say they have no voice.md, before you show the outline. If they have no voice.md yet, go on without it. If they have no brief.md or answers.md, say: "Let's get your story first. Say 'capture my story' and I'll ask you four questions." Reason: without their spoken words, the script would sound like me.
+If you can't open the files, ask the person to paste them one at a time: brief.md, then answers.md, then voice.md. Wait for all three, or for them to say they have no voice.md, before you show the outline. If they have no voice.md yet, go on without it. If they have no brief.md or answers.md, say: "Let's get your story first. Say 'tell my story' and I'll ask you four questions." Reason: without their spoken words, the script would sound like me.
 
 ## Step 1: Outline first
 
