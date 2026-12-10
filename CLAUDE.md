@@ -2,7 +2,7 @@
 
 > IMPORTANT: Everything in this repo is public-facing, so do not place any sensitive info here and make sure to distinguish between what should be internal-facing info (e.g. secrets, PII, recording guides/scripts), and public-facing info (instructions, how-to guides, actual code utilized). If there is information the assistant needs across sessions but should not be published, put it in the `.internal/` folder which is ignored by git per the `.gitignore`.
 
-This repo is a Claude plugin with three skills (`skills/capture-story`, `skills/draft-script`, `skills/check-script`), a worked example in `examples/`, and `WORKBOOK.md`, the step-by-step guide for the workshop.
+This repo is a Claude plugin with six skills in process order (`skills/content-setup`, `skills/research-my-topic`, `skills/tell-my-story`, `skills/write-my-script`, `skills/check-my-script`, `skills/finish-my-video`), a worked example in `examples/`, `WORKBOOK.md` (the step-by-step guide for the workshop) and `RESOURCES.md` (tools by category).
 
 ## Rules for anyone editing this repo
 
