@@ -1,6 +1,6 @@
 # Script to Screen
 
-Script to Screen is six small skills for Claude that take you from "who are my videos for?" to a recorded video with its YouTube title and description, all in your own voice. They follow the process Kyle Chalmers uses for his own channel. A skill is a saved set of instructions that teaches Claude one job. The idea is talk first, AI second: you tell your story out loud, and Claude builds the script from your own words, then a fresh chat checks the draft for writing habits that don't sound like you. Kyle ([kclabs.ai](https://kclabs.ai), [YouTube](https://www.youtube.com/@kylechalmersdataai)) built it for the Script to Screen workshop.
+Script to Screen is nine small skills for Claude that take a small business owner from "I have no setup" to a short video on YouTube and a post about it, all in your own voice. A skill is a saved set of instructions that teaches Claude one job. The idea is talk first, AI second: you tell your story out loud, Claude builds the script from your own words, a fresh chat checks it, and then Claude coaches you through recording, editing, posting and sharing. Kyle Chalmers ([kclabs.ai](https://kclabs.ai), [YouTube](https://www.youtube.com/@kylechalmersdataai)) built it for the Script to Screen workshop, following the process he uses for his own channel.
 
 ## What you end up with
 
@@ -8,15 +8,19 @@ One folder on your computer, with one folder inside it per video:
 
 ```
 My Videos/
-  voice.md                      your Voice DNA: your mission, how you talk, your newest spoken answers
-  2026-12-04 why your AC freezes/
-    research.md                 optional: what customers ask, with links
-    answers.md                  your answers, exactly as you said them
-    brief.md                    the plan: your opening line, your story, its arc
-    script.md                   the script, in short numbered takes
-    check.md                    the check report on your script
-    youtube.md                  your title options, description, tags and thumbnail text
+  voice.md                  how you talk and what you stand for, in your own words
+  RESOURCES.md              a copy of the tools list (optional)
+  2026-12-11 green pool after a storm/
+    1-brief.md              the plan: your opening line, your real story, the order you'll tell it
+    2-script.md             the script, in short numbered takes
+    3-review.md             a fresh chat's notes on your script
+    4-publish.md            title options, description, tags, thumbnail plan, upload steps
+    5-share.md              posts about your video, LinkedIn first
+    takes/                  the clips you record
+    edit/                   your edited video and its captions
 ```
+
+Each video folder starts with the date, so the newest one is always easy to find. The numbers in front of the file names show the order they're made in.
 
 Every file is a Markdown file (the name ends in `.md`). That's plain text with a few simple marks, like `#` in front of a heading. Claude shows these files neatly, and any text editor opens them.
 
@@ -33,18 +37,18 @@ Cowork is a tab in the Claude desktop app where Claude can open and save files i
 3. Choose **Add**, then **Add marketplace**.
 4. Enter `kyle-chalmers/script-to-screen` and confirm.
 5. Open **script-to-screen** and choose **Add** (on some screens the button says **Install**).
-6. Check that it works: start a new chat and type "content setup". Claude should ask who your videos are for.
+6. Check that it works: start a new chat and type "set up my studio". Claude should ask where you want your My Videos folder.
 
 Good to know:
 
-- A paid Claude plan is recommended, so Claude can save files to a folder on your computer. On the free plan you can still add the plugin and use it in chat.
-- If Claude doesn't react to "content setup", type `/` and pick **content-setup** from the list. If it isn't there, open **Settings** > **Capabilities** and turn on **Code execution and file creation**.
+- Saving files straight into your My Videos folder works in Cowork (which needs a paid Claude plan) and in Claude Code. In regular chat, Claude shows each file and you save it yourself. Every step works either way.
+- If Claude doesn't react to "set up my studio", type `/` and pick **set-up-my-studio** from the list. If it isn't there, open **Settings** > **Capabilities** and turn on **Code execution and file creation**.
 - If you sign in with a company Claude account, your company may block adding a marketplace. Use a personal account instead.
 - If adding the marketplace doesn't work, download these files as one ZIP file instead. Go to the [project page on GitHub](https://github.com/kyle-chalmers/script-to-screen) (the website where these files live), choose **Code**, then **Download ZIP**. Then in **Customize** > **Plugins**, choose **Add** > **Upload plugin** and pick the ZIP file. A company account that blocks plugins blocks this too.
 
 ### Path B: Claude Code
 
-Claude Code is the version of Claude that works with files and folders on your computer, in the Code tab of the desktop app or in a terminal.
+Claude Code is the version of Claude that works with files and folders on your computer, in the Code tab of the desktop app or in a terminal (a window where you type commands).
 
 1. Type this and press Enter:
    ```
@@ -59,39 +63,88 @@ Claude Code is the version of Claude that works with files and folders on your c
 ### Path C: No install (any chat app)
 
 1. Open the skill you need on GitHub:
-   - [content-setup](skills/content-setup/SKILL.md)
-   - [research-my-topic](skills/research-my-topic/SKILL.md)
-   - [tell-my-story](skills/tell-my-story/SKILL.md)
+   - [set-up-my-studio](skills/set-up-my-studio/SKILL.md)
+   - [build-my-voice](skills/build-my-voice/SKILL.md)
+   - [plan-my-video](skills/plan-my-video/SKILL.md)
    - [write-my-script](skills/write-my-script/SKILL.md)
-   - [check-my-script](skills/check-my-script/SKILL.md)
-   - [finish-my-video](skills/finish-my-video/SKILL.md)
+   - [review-my-script](skills/review-my-script/SKILL.md)
+   - [record-my-video](skills/record-my-video/SKILL.md)
+   - [edit-my-video](skills/edit-my-video/SKILL.md)
+   - [publish-my-video](skills/publish-my-video/SKILL.md)
+   - [share-my-video](skills/share-my-video/SKILL.md)
 2. Click the copy button at the top right of the file (two overlapping squares; hover over it and it says "Copy raw file").
 3. Open a new chat in any AI app and paste it in.
-4. Then say what you want, for example "content setup".
+4. Then say what you want, for example "plan my video".
 
-If the chat can't save files, Claude prints each file with its name on the line above. Copy each one into a text file with that name. If your computer adds `.txt` to the end of the name, that's fine. `voice.md` goes in My Videos, and the others go in a folder inside it named with today's date and your topic.
+If the chat can't save files, Claude prints each file with its name on the line above. Copy each one into a text file with that name. If your computer adds `.txt` to the end of the name, that's fine. `voice.md` goes in My Videos, and the others go in your video's folder inside it.
+
+## Two ways to start a step
+
+Every step starts one of two ways:
+
+1. Type the plain words, like **plan my video**, and press send.
+2. Type `/` and pick the skill from the list, like **plan-my-video**. In Claude Code it shows as **script-to-screen:plan-my-video**, and typing `/plan-my-video` works too.
+
+| Step | Type this | Or pick this after `/` |
+|---|---|---|
+| 1 | set up my studio | set-up-my-studio |
+| 2 | build my voice | build-my-voice |
+| 3 | plan my video | plan-my-video |
+| 4 | write my script | write-my-script |
+| 5 | review my script | review-my-script |
+| 6 | record my video | record-my-video |
+| 7 | edit my video | edit-my-video |
+| 8 | publish my video | publish-my-video |
+| 9 | share my video | share-my-video |
 
 ## Use it
 
-Once, before your first video:
+Setup, once:
 
-- **"content setup"**: Claude asks who your videos are for, what changes for them after a year of watching, and a few questions about how you talk. Your answers become your Voice DNA, the `voice.md` file every later step reads.
+1. **set up my studio**: Claude makes your My Videos folder, asks what you'll record on and what you already have, and offers the free tools later steps use, one at a time, only on your yes.
+2. **build my voice**: you paste a few emails or posts and answer seven questions out loud. Claude saves `voice.md`: your mission, who your videos are for, how you talk and the words you never say.
 
-Then for each video, in this order:
+Pre-production, for each video:
 
-0. **"research my topic"** (optional): Claude finds what customers actually ask about your topic, with a link for each, and asks what you know that those answers miss.
-1. **"tell my story"**: Claude asks four questions, one at a time, and you answer out loud with dictation (your computer typing what you say). It shows your opening line, your real story and your story's arc back to you, word for word. You approve them before anything is saved.
-2. **"write my script"**: Claude shows an outline first. You approve the order, then it writes the script in short numbered takes you can record one at a time.
-3. **"check my script"**, in a NEW chat (or a new task in Cowork): Claude reports lines that don't sound like you, each with a suggested fix from your own words. It never changes your script. You decide each one.
+3. **plan my video**: Claude asks your topic, offers a quick look at what customers ask online (every finding linked) or lets you skip it, then asks four story questions you answer out loud. It shows your opening line, your real moment and the order of the video back to you, word for word, and saves `1-brief.md` in a new dated folder after your yes.
+4. **write my script**: Claude shows a short bullet outline first and can read it out loud so you hear the shape. After your yes, it writes `2-script.md` in short numbered takes of about a minute in all.
+5. **review my script**, in a new chat or a different AI like ChatGPT or Gemini: a fresh reader checks for claims that may not be true, lines that pull against your mission, and writing that won't sound like you. It saves `3-review.md` and never changes your script. You decide each finding.
 
-4. Read the script out loud with a timer and record it one take at a time.
-5. **"finish my video"**: Claude writes three title options, a description, tags and thumbnail text in your voice, plus a short checklist for posting to YouTube.
+Production:
+
+6. **record my video**: Claude coaches you through sound first, then light and framing, then one take at a time. It saves nothing; your clips go in `takes/`.
+
+Post-production:
+
+7. **edit my video**: if your computer can run the editing programs, Claude cuts your takes into one video with captions and saves them in `edit/`. If not, it gives you a cut list with times and the clicks for a free editor like CapCut or iMovie.
+8. **publish my video**: three title options, a description, tags, thumbnail text and a description to paste into an image tool, plus the upload steps and a once-only YouTube settings checklist. It saves `4-publish.md`.
+
+Sharing:
+
+9. **share my video**: posts in your voice for the places you already show up, LinkedIn first, with a still or short GIF from your video and the link in the first comment. It saves `5-share.md`. You post them yourself.
+
+## Using it in ChatGPT (or Gemini)
+
+The skills are plain instructions, so they work in other AI apps too. Copy a skill the same way as Path C, then pick one of these:
+
+- **A ChatGPT Project.** In ChatGPT, click **Projects**, then **New project**, give it a name like "Plan my video", open the project's **Instructions**, and paste the whole SKILL.md. Every chat in that project follows it.
+- **A custom GPT.** Click **Explore GPTs**, then **Create**, then the **Configure** tab, and paste the whole SKILL.md into **Instructions**. Custom GPT instructions hold about 8,000 characters, and plan-my-video and edit-my-video are longer, so use a Project or the next option for those.
+- **The start of a chat.** Paste the whole SKILL.md as your first message, then say what you want.
+
+Use one skill per project or GPT, so each one does one job. If a box says the text is too long, paste the skill as the first message of a chat instead.
+
+Google Gemini works the same way with a **Gem**: create a new Gem and paste the whole SKILL.md into its instructions.
+
+Two things to know:
+
+- These apps print each file for you to save, since they can't save into your My Videos folder. Copy each one into a text file with the name Claude gives it.
+- review-my-script is designed to run in a different AI from the one that wrote your script. Writing in Claude and reviewing in ChatGPT or Gemini is a good way to use it.
 
 ## Learn more
 
-- [WORKBOOK.md](WORKBOOK.md) walks through the whole process step by step, from setup to posting.
+- [WORKBOOK.md](WORKBOOK.md) walks through the whole process in five sessions, from setup to sharing.
 - [RESOURCES.md](RESOURCES.md) lists the tools for recording, editing, captions, thumbnails and Shorts: the ones Kyle uses and easy ones others use.
-- [examples/tuesday-pool-care](examples/tuesday-pool-care/) shows every file for one made-up pool service, including a first draft and the check that caught its problems.
+- [examples/tuesday-pool-care](examples/tuesday-pool-care/) shows every file for one made-up pool service, including a first draft and the review that caught its problems.
 
 ## Your files and your privacy
 

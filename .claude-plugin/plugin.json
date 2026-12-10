@@ -1,7 +1,7 @@
 {
   "name": "script-to-screen",
-  "version": "0.12.0",
-  "description": "Talk first, AI second. Set up your mission and Voice DNA once, research a topic, tell your story out loud, write and check a short script, then get your YouTube title and description, all in your own words.",
+  "version": "1.0.0",
+  "description": "Make a short video that sounds like you, from setup to sharing, in nine steps: set up my studio, build my voice, plan my video, write my script, review my script, record my video, edit my video, publish my video, share my video.",
   "author": {
     "name": "Kyle Chalmers",
     "url": "https://kclabs.ai"

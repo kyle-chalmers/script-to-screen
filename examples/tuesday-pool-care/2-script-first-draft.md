@@ -1,5 +1,13 @@
 # Why your pool turns green after a storm
 
+## Outline
+
+- Open: "hey, if your pool turned green right after a storm, you probably didn't do anything wrong."
+- The storm knocks the power out, and two, three days later it's green.
+- The real moment: pea soup, couldn't see the bottom step, and the old dial timer had stopped.
+- What to do: match the timer to your phone, dump the skimmer basket.
+- The ask: if it's already green, call me.
+
 ## Take 1
 
 Hey, if your pool turned green right after a storm, you probably didn't do anything wrong. Monsoon storms bring wind, dust, and downtime. It's not your chemicals. It's your timer.
@@ -22,4 +30,4 @@ Already green? Call Tuesday Pool Care today for a free post-storm checkup.
 
 Word count: 161 (aim for 120 to 170)
 
-Read it out loud with a timer on your phone. Aim for 60 to 90 seconds.
+You don't have to say it word for word on camera. Keep to the outline and say it your way. The outline is what matters.
