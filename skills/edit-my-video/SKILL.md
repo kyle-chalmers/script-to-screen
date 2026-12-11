@@ -255,18 +255,20 @@ You can't touch the clips, so you build the cut list with them, then give exact 
    2. Click Import, choose the clips in your takes folder, and drag them onto the timeline at the bottom, in order.
    3. For each cut in the list: click the clip, move the white line to the time, and click Split (the icon that looks like a line through a box, or press Ctrl+B, Cmd+B on a Mac). Click the piece you don't want and press Delete. The pieces slide together on their own.
    4. Captions: click Captions (in some versions, Text, then Auto captions), then Generate. Read every line and fix names it got wrong. If CapCut asks you to pay for captions, skip this; YouTube makes captions for free after you upload.
-   5. Click Export at the top right. Choose 1080p, then Export. Save it into your video's `edit` folder.
+   5. Click Export at the top right. Choose 1080p, then Export. Name it `edited` and save it into your video's `edit` folder, so "publish my video" finds it.
 
    iMovie, free on a Mac:
    1. Open iMovie, click Create New, then Movie.
    2. Click Import Media, choose the clips in `takes`, then drag them onto the timeline, in order.
    3. For each cut: click the clip, move the playhead to the time, and press Cmd+B to split. Click the piece you don't want and press Delete.
    4. iMovie can't make captions from speech. YouTube makes them for you after you upload, or use CapCut.
-   5. Click the share button at the top right, then Export File, and save it into `edit`.
+   5. Click the share button at the top right, then Export File, name it `edited`, and save it into `edit`.
 
    On an iPhone: the Photos app can only trim the start and end of one clip (tap Edit, then drag the yellow ends). To join clips, use iMovie on the iPhone (free): Create Project, Movie, pick the clips in order, then tap a clip, move to the time, and tap Actions, then Split. Or use the free CapCut app, which also makes captions.
 
    On Android: use CapCut (free); the steps match the computer version.
+
+   On a phone, send the finished video to the computer (AirDrop, cable or a cloud folder) and save it in `edit` as `edited.mp4`.
 
 5. Captions without CapCut: YouTube makes captions on its own after upload. Tell them "publish my video" covers checking them.
 
