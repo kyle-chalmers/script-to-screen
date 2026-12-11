@@ -25,13 +25,13 @@ Both are good. Path 2 is not a failure; plenty of people edit this way.
 ```
 My Videos/
   voice.md
-  2026-12-11 green pool after a storm/
+  1 green pool after a storm/
     1-brief.md  2-script.md  3-review.md  4-publish.md  5-share.md
     takes/      the recorded clips
     edit/       what this step makes
 ```
 
-The current video is the folder inside My Videos with the newest date. Tell them its name and how many clips are in its `takes` folder, and ask "Is this the one?" Never make a new video folder. If there's no My Videos folder or no video folder yet, say: "Let's plan the video first. Say 'plan my video'." If `takes` is empty, say: "Put your clips in the takes folder first. 'record my video' shows how." Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, read `brief.md` and `answers.md` together as `1-brief.md`, and `script.md`, `check.md` and `youtube.md` as `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
+The current video is the folder inside My Videos with the highest number at the start of its name (`3 ...` comes after `2 ...`). A folder whose name starts with a date (like `2026-12-11 ...`) was made with an older version; treat it as older than any numbered folder. Tell them its name and how many clips are in its `takes` folder, and ask "Is this the one?" Never make a new video folder. If there's no My Videos folder or no video folder yet, say: "Let's plan the video first. Say 'plan my video'." If `takes` is empty, say: "Put your clips in the takes folder first. 'record my video' shows how." Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, read `brief.md` and `answers.md` together as `1-brief.md`, and `script.md`, `check.md` and `youtube.md` as `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
 
 The two rules editing follows, from "record my video":
 
@@ -57,7 +57,7 @@ That 250 MB includes a speech-to-text model, downloaded once. If the download is
 ## Path 1: Automatic
 
 1. Save the editing program below as `edit_video.py` in a temporary folder, not in their video folder, exactly as written.
-2. Plan the cuts. Run it with `plan` and the full path of the video folder in quotes, for example: `uv run --with faster-whisper --with imageio-ffmpeg python edit_video.py plan "/Users/sam/Desktop/My Videos/2026-12-11 green pool after a storm"`. It reads every clip, writes `edit/transcript.md` (every word with its time) and `edit/cut-list.md`, and prints the cut list.
+2. Plan the cuts. Run it with `plan` and the full path of the video folder in quotes, for example: `uv run --with faster-whisper --with imageio-ffmpeg python edit_video.py plan "/Users/sam/Desktop/My Videos/1 green pool after a storm"`. It reads every clip, writes `edit/transcript.md` (every word with its time) and `edit/cut-list.md`, and prints the cut list.
 3. Show the cut list in plain words, for example:
 
    > Here's what I'd cut:

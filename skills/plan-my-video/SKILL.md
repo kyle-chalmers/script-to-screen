@@ -1,6 +1,6 @@
 ---
 name: plan-my-video
-description: "Plans one short video for a small business owner: picks the topic, offers a quick web search of what customers ask (every finding linked, never an invented number) or lets them skip it, asks four story questions to answer out loud, checks their opening line, real story and narrative arc with them, and saves 1-brief.md in a new dated video folder. Use when someone says 'plan my video', 'start a new video', 'I have a video idea', 'research my topic', 'tell my story', or pastes a voice memo about a customer problem."
+description: "Plans one short video for a small business owner: picks the topic, offers a quick web search of what customers ask (every finding linked, never an invented number) or lets them skip it, asks four story questions to answer out loud, checks their opening line, real story and narrative arc with them, and saves 1-brief.md in a new numbered video folder. Use when someone says 'plan my video', 'start a new video', 'I have a video idea', 'research my topic', 'tell my story', or pastes a voice memo about a customer problem."
 ---
 
 # Plan My Video
@@ -22,13 +22,13 @@ Every Script to Screen step uses the same folders:
 ```
 My Videos/
   voice.md
-  2026-12-11 green pool after a storm/
+  1 green pool after a storm/
     1-brief.md  2-script.md  3-review.md  4-publish.md  5-share.md
     takes/  edit/
 ```
 
 - My Videos is the folder named My Videos. If you can't see it, ask where it is. If they don't have one, ask where they want it (Desktop or Documents is fine) and make it.
-- A video folder is named with the date and the topic in a few words. The current video is the one with the newest date.
+- A video folder is named with a number and the topic in a few words: `1 green pool after a storm`, then `2 ...` for the next video. The current video is the one with the highest number. A folder whose name starts with a date (like `2026-12-11 ...`) was made with an older version; treat it as older than any numbered folder.
 - Only this step makes a new video folder. If the current video has no 2-script.md yet, ask: "Are we still planning [folder name], or is this a new video?" Use the old folder unless they say it's new. Reason: two folders for one video means later steps pick the wrong one.
 
 ## Step 1: The topic
@@ -105,7 +105,7 @@ Here is that check for an invented pool service:
 
 ## Step 5: Save 1-brief.md
 
-Make the video folder inside My Videos, named with today's date and the topic in a few words, like `2026-12-11 green pool after a storm`. Ask for the date if you don't know it. Make two empty folders inside it: `takes` and `edit`.
+Make the video folder inside My Videos, named with the next number and the topic in a few words, like `1 green pool after a storm`. The next number is one more than the highest number already at the start of a folder name in My Videos; the first video is 1. If you can't see their folders, ask how many videos they've planned so far. Make two empty folders inside it: `takes` and `edit`.
 
 Write 1-brief.md as simple Markdown: a `# ` title line with the topic, then each part under its own `## ` line, a blank line between paragraphs, no tables and no bold:
 
@@ -127,4 +127,4 @@ Tell them in one line what was saved, then the next step: "Say 'write my script'
 
 ## If you can't save files
 
-Print 1-brief.md in full with its file name on the line above it, then the new "Newest answers" part for voice.md. Tell them: "Make a folder inside My Videos named [date and topic], and save this as 1-brief.md in it. Then add the answers part to the bottom of your voice.md." If their computer adds .txt to a name, that's fine. If voice.md isn't in reach, ask them to paste it before you start, so you know their never-say words.
+Print 1-brief.md in full with its file name on the line above it, then the new "Newest answers" part for voice.md. Tell them: "Make a folder inside My Videos named with the next number and the topic, like `2 why my pool is cloudy`, and save this as 1-brief.md in it. Then add the answers part to the bottom of your voice.md." If their computer adds .txt to a name, that's fine. If voice.md isn't in reach, ask them to paste it before you start, so you know their never-say words.

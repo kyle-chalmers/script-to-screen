@@ -1,4 +1,4 @@
-# Review: 2026-12-11 green pool after a storm
+# Review: 1 green pool after a storm
 
 Verdict: Close. One promise to confirm and three lines that sound written.
 

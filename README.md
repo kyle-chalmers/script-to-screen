@@ -11,7 +11,7 @@ My Videos/
   voice.md                  how you talk and what you stand for, in your own words
   RESOURCES.md              a copy of the tools list (optional)
   studio.md                 what your computer can do: "Editing: automatic" or "Editing: guided"
-  2026-12-11 green pool after a storm/
+  1 green pool after a storm/
     1-brief.md              the plan: your opening line, your real story, the order you'll tell it
     2-script.md             the script, in short numbered takes
     3-review.md             a fresh chat's notes on your script
@@ -21,7 +21,7 @@ My Videos/
     edit/                   your edited video and its captions
 ```
 
-Each video folder starts with the date, so the newest one is always easy to find. The numbers in front of the file names show the order they're made in.
+Each video folder starts with a number (1 for your first video, 2 for the next), so the newest one is always the highest number. The numbers in front of the file names show the order they're made in.
 
 Every file is a Markdown file (the name ends in `.md`). That's plain text with a few simple marks, like `#` in front of a heading. Claude shows these files neatly, and any text editor opens them.
 
@@ -108,9 +108,9 @@ Setup, once:
 
 Pre-production, for each video:
 
-3. **plan my video**: Claude asks your topic, offers a quick look at what customers ask online (every finding linked) or lets you skip it, then asks four story questions you answer out loud. It shows your opening line, your real moment and the order of the video back to you, word for word, and saves `1-brief.md` in a new dated folder after your yes.
+3. **plan my video**: Claude asks your topic, offers a quick look at what customers ask online (every finding linked) or lets you skip it, then asks four story questions you answer out loud. It shows your opening line, your real moment and the order of the video back to you, word for word, and saves `1-brief.md` in a new numbered folder after your yes.
 4. **write my script**: Claude shows a short bullet outline first and can read it out loud so you hear the shape. After your yes, it writes `2-script.md` in short numbered takes of about a minute in all.
-5. **review my script**, in a new chat or a different AI like ChatGPT or Gemini: a fresh reader checks for claims that may not be true, lines that pull against your mission, and writing that won't sound like you. It saves `3-review.md` and never changes your script. You decide each finding.
+5. **review my script**: Claude hands your script to a fresh reviewer that hasn't seen the chat that wrote it (where the app can start one; otherwise it gives you one thing to paste into a new chat, or use ChatGPT or Gemini), and you read your script out loud while it works. The reviewer checks for claims that may not be true, lines that pull against your mission, and writing that won't sound like you. It saves `3-review.md` and never changes your script. You decide each finding.
 
 Production:
 

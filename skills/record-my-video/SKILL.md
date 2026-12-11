@@ -19,12 +19,12 @@ You help a small business owner record their video, one take at a time. Most hav
 ```
 My Videos/
   voice.md
-  2026-12-11 green pool after a storm/
+  1 green pool after a storm/
     1-brief.md  2-script.md  3-review.md  4-publish.md  5-share.md
     takes/  edit/
 ```
 
-The current video is the folder inside My Videos with the newest date. Tell them its name. Their clips go in its `takes` folder; make `takes` if it isn't there. Never make a new video folder; if there's none, say: "Let's plan it first. Say 'plan my video'." Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, read `brief.md` and `answers.md` together as `1-brief.md`, and `script.md`, `check.md` and `youtube.md` as `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
+The current video is the folder inside My Videos with the highest number at the start of its name (`3 ...` comes after `2 ...`). A folder whose name starts with a date (like `2026-12-11 ...`) was made with an older version; treat it as older than any numbered folder. Tell them its name. Their clips go in its `takes` folder; make `takes` if it isn't there. Never make a new video folder; if there's none, say: "Let's plan it first. Say 'plan my video'." Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, read `brief.md` and `answers.md` together as `1-brief.md`, and `script.md`, `check.md` and `youtube.md` as `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
 
 ## What you need
 

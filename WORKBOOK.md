@@ -190,7 +190,7 @@ Your arc:
 Are these your words and your arc?
 ```
 
-If they're your words, say yes. If anything is off, say what to change. After your yes, Claude makes a folder for this video named with the date and topic, like `2026-12-11 green pool after a storm`, saves `1-brief.md` in it, and adds your answers to `voice.md`. See the [example brief](examples/tuesday-pool-care/1-brief.md).
+If they're your words, say yes. If anything is off, say what to change. After your yes, Claude makes a folder for this video named with the next number and the topic, like `1 green pool after a storm`, saves `1-brief.md` in it, and adds your answers to `voice.md`. See the [example brief](examples/tuesday-pool-care/1-brief.md).
 
 ### Step 2: Write your script
 
@@ -237,26 +237,26 @@ change these lines: take 3 sounds stiff. I'd say "those old timers just stop whe
 
 You can also open `2-script.md` in a text editor (right-click the file and choose Open With, then TextEdit on a Mac or Notepad on Windows), type a note in square brackets starting with `me:` next to the line, save it, then tell Claude "change these lines". For example: `[me: I'd never say "ensure", I'd say "make sure"]`.
 
-### Step 3: Review your script in a fresh chat
+### Step 3: Review your script with fresh eyes
 
-The chat that wrote your script reads right past its own habits, the same way it's hard to proofread your own email. A brand-new chat reads it cold and catches what the first one missed.
+The chat that wrote your script reads right past its own habits, the same way it's hard to proofread your own email. A reviewer that never saw that chat reads it cold and catches what the first one missed.
 
-1. Open a new chat (in Cowork, start a new task). Or, in ChatGPT or Gemini: start a new chat, paste the whole review-my-script skill, attach `2-script.md`, `1-brief.md` and `voice.md`, and save the answer as `3-review.md` in your video folder.
-2. Type:
+1. Type:
 
    ```
    review my script
    ```
 
    Or type `/` and pick **review-my-script**.
-3. If it asks, paste `2-script.md`, `1-brief.md` and `voice.md`, one at a time.
+2. Where Claude can start a helper with a fresh conversation, it hands the review to one. While it works (a minute or two), read your script out loud, start to finish, the way you'd say it on camera. Mark any line that doesn't sound like you, and tell Claude which ones when it asks.
+3. If Claude can't start a helper, it gives you one block to paste into a new chat (in Cowork, a new task). Paste it there. Or, in ChatGPT or Gemini: start a new chat, paste the whole review-my-script skill, attach `2-script.md`, `1-brief.md` and `voice.md`, and save the answer as `3-review.md` in your video folder.
 
 ### What you should see
 
 A short report, saved as `3-review.md`:
 
 ```
-# Review: 2026-12-11 green pool after a storm
+# Review: 1 green pool after a storm
 
 Verdict: Close. One promise to confirm and two lines that sound written.
 
@@ -282,7 +282,7 @@ The review never changes your script. To make changes, edit `2-script.md` yourse
 
 ### If you get stuck
 
-- **Claude says it helped write this script.** You're in the chat that wrote it. Open a new chat or a different AI and try again.
+- **Claude says it helped write this script.** This app can't start a fresh reviewer, and you're in the chat that wrote it. Paste the block it gives you into a new chat.
 - **The script is over 170 words.** Say "cut one take". Claude tells you which one it would cut and asks first.
 - **Claude made something up.** Name the line and say "I never said that, take it out."
 - **Claude asks if you're still planning the last video.** Say "this is a new video" if it is. Only "plan my video" makes a new folder.
@@ -511,7 +511,7 @@ Once you've made one video, the next ones go faster. Pick a regular time each we
 1. **Pick a question (2 minutes).** Think of a question a customer asked you this week. That's your topic.
 2. **Plan (10 minutes).** Say "plan my video" and answer the four questions out loud.
 3. **Write (5 minutes).** Say "write my script", listen to the outline, and approve it.
-4. **Review (5 minutes).** In a new chat or a different AI, say "review my script". Decide each finding.
+4. **Review (5 minutes).** Say "review my script" and read your script out loud while the fresh reviewer works. Decide each finding.
 5. **Record (10 minutes).** Say "record my video" and go one take at a time.
 6. **Edit and publish (15 minutes).** Say "edit my video", then "publish my video".
 7. **Share (5 minutes).** Say "share my video" and post it.

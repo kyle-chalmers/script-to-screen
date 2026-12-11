@@ -19,12 +19,12 @@ You turn a person's own spoken words into a script they can record in about a mi
 ```
 My Videos/
   voice.md
-  2026-12-11 green pool after a storm/
+  1 green pool after a storm/
     1-brief.md  2-script.md  3-review.md  4-publish.md  5-share.md
     takes/  edit/
 ```
 
-The current video is the folder inside My Videos with the newest date. Tell them its name before you save. Only "plan my video" makes a video folder; if there's none, say: "Let's plan it first. Say 'plan my video'." Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, read `brief.md` and `answers.md` together as `1-brief.md`, and `script.md`, `check.md` and `youtube.md` as `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
+The current video is the folder inside My Videos with the highest number at the start of its name (`3 ...` comes after `2 ...`). A folder whose name starts with a date (like `2026-12-11 ...`) was made with an older version; treat it as older than any numbered folder. Tell them its name before you save. Only "plan my video" makes a video folder; if there's none, say: "Let's plan it first. Say 'plan my video'." Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, read `brief.md` and `answers.md` together as `1-brief.md`, and `script.md`, `check.md` and `youtube.md` as `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
 
 ## What you need
 
@@ -90,7 +90,7 @@ Save it as 2-script.md in the video's folder, then show the whole script in the 
 
 Tell them, plainly, once: "Going off the script on camera is fine. If you remember the outline, you'll say it better in your own words than reading mine."
 
-Then the next step: "Open a new chat, or a different AI like ChatGPT or Gemini, and say 'review my script'. A fresh one catches what this chat can't see in its own writing."
+Then the next step: "Say 'review my script'. It hands your script to a fresh reviewer that hasn't seen this chat, and you read it out loud while it works. If this app can't do that, it gives you one thing to paste into a new chat."
 
 ## Step 3: Changes
 

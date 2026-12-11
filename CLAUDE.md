@@ -10,6 +10,6 @@ This repo is a Claude plugin with nine skills in process order (`skills/set-up-m
 - Writing here is for small business owners, not developers. Plain words, short steps, no jargon without a definition.
 - No em dashes or en dashes anywhere. Use a comma, a period, or "to".
 - Each `SKILL.md` must work when pasted whole into any chat, with no other file loaded.
-- Every skill uses the same folder layout (`My Videos/voice.md` and `studio.md`, then one `YYYY-MM-DD topic/` folder per video with `1-brief.md` to `5-share.md`, `takes/` and `edit/`). Only plan-my-video makes a video folder.
+- Every skill uses the same folder layout (`My Videos/voice.md` and `studio.md`, then one numbered `N topic/` folder per video (`1 green pool after a storm`) with `1-brief.md` to `5-share.md`, `takes/` and `edit/`). Only plan-my-video makes a video folder.
 - The editing program inside `skills/edit-my-video/SKILL.md` is the tested copy. If you change it, test it on real clips before you ship.
 - No top-level `bin/` folder. It stops the plugin from installing in Claude chat and Cowork.
