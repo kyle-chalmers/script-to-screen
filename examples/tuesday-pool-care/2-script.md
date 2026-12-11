@@ -1,5 +1,13 @@
 # Why your pool turns green after a storm
 
+## Outline
+
+- Open: "hey, if your pool turned green right after a storm, you probably didn't do anything wrong."
+- The storm knocks the power out, and two, three days later it's green.
+- The real moment: pea soup, couldn't see the bottom step, and the old dial timer had stopped.
+- What to do: match the timer to your phone, dump the skimmer basket.
+- The ask: if it's already green, call me.
+
 ## Take 1
 
 Hey, if your pool turned green right after a storm, you probably didn't do anything wrong. The monsoon comes through, the power goes out for a couple hours, and nobody's thinking about the pool. Two, three days later it's green.
@@ -22,4 +30,4 @@ And if it's already green, just call me, or call your pool guy, whoever.
 
 Word count: 169 (aim for 120 to 170)
 
-Read it out loud with a timer on your phone. Aim for 60 to 90 seconds.
+You don't have to say it word for word on camera. Keep to the outline and say it your way. The outline is what matters.

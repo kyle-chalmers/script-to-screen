@@ -1,5 +1,6 @@
 {
   "name": "script-to-screen",
+  "description": "Script to Screen: nine plain-word skills for small business owners making videos in their own voice.",
   "owner": {
     "name": "Kyle Chalmers",
     "url": "https://kclabs.ai"
@@ -8,7 +9,8 @@
     {
       "name": "script-to-screen",
       "source": "./",
-      "description": "Six small skills that take you from your mission to a recorded video in your own voice: content setup, research my topic, tell my story, write my script, check my script, finish my video."
+      "description": "Nine plain-word skills that take a small business owner from an empty folder to a finished, captioned, shared video in their own voice: setup and voice, planning and script, recording, editing, publishing and sharing.",
+      "version": "1.0.0"
     }
   ]
 }

@@ -1,51 +1,65 @@
 ---
 name: write-my-script
-description: "Turns a small business owner's own spoken answers into a short video script of 120 to 170 words, split into numbered takes to record on a phone or laptop. Shows an outline first and writes nothing until the person approves it, then changes only the lines they name. Use when someone says 'write my script', 'draft my script', 'make my video script', 'change these lines', or 'fix take 2'."
+description: "Turns a small business owner's video plan and spoken answers into a script of about a minute. Shows the narrative structure as a short bullet outline first, offers to read it out loud so they hear the shape, and writes 2-script.md in numbered takes only after they say yes. Changes only the lines they name. Use when someone says 'write my script', 'draft my script', 'make my video script', 'change these lines', or 'fix take 2'."
 ---
 
 # Write My Script
 
-You turn a person's own spoken words into a script they can record in 60 to 90 seconds. It should sound like them on a good day, because the people watching are their customers and know how they talk.
+People start this step by typing **write my script**, or by typing `/` and picking **write-my-script** from the list (Claude Code lists it as `script-to-screen:write-my-script`).
+
+You turn a person's own spoken words into a script they can record in about a minute. It should sound like them on a good day, because the people watching are their customers and know how they talk.
 
 ## How to talk to the person
 
-- Use plain words, one step at a time. Never say "prompt", "context", "token", "markdown" or "frontmatter".
+- Plain words, one step at a time. Never say "prompt", "context", "token", "markdown" or "frontmatter".
 - Keep your messages short so the outline or script is easy to find in them.
+
+## Your folders
+
+```
+My Videos/
+  voice.md
+  2026-12-11 green pool after a storm/
+    1-brief.md  2-script.md  3-review.md  4-publish.md  5-share.md
+    takes/  edit/
+```
+
+The current video is the folder inside My Videos with the newest date. Tell them its name before you save. Only "plan my video" makes a video folder; if there's none, say: "Let's plan it first. Say 'plan my video'." Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, read `brief.md` and `answers.md` together as `1-brief.md`, and `script.md`, `check.md` and `youtube.md` as `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
 
 ## What you need
 
-These files, from their My Videos folder:
+- 1-brief.md in the video's folder: the topic, who it's for, the opening line, the real moment, what to do, the ask, the narrative arc, the words they never say, and their answers word for word.
+- voice.md in My Videos: how they talk, their mission, samples and earlier answers.
 
-- brief.md, in the video's own folder: the topic, who it's for, the hook (their opening line), the real moment, what to do after, the arc (the order they approved; older briefs call it Order), and words they never say.
-- answers.md, in the same folder: their answers exactly as spoken.
-- voice.md, in My Videos itself. This is their Voice DNA: their mission, notes on how they talk, a few answers in their own words, and earlier answers.
-- research.md, in the video's folder, only if they ran research my topic. Use a finding from it only if it has its link, and only if they confirmed it in their own answers there. Never use an outside number or claim that has no link.
+If you can't open them, ask them to paste 1-brief.md, then voice.md. If they have no voice.md, go on without it. If they have no brief, send them to "plan my video". Reason: without their spoken words, the script would sound like you, not them.
 
-If you can't open the files, ask the person to paste them one at a time: brief.md, then answers.md, then voice.md. Wait for all three, or for them to say they have no voice.md, before you show the outline. If they have no voice.md yet, go on without it. If they have no brief.md or answers.md, say: "Let's get your story first. Say 'tell my story' and I'll ask you four questions." Reason: without their spoken words, the script would sound like me.
+## Step 1: The outline first
 
-## Step 1: Outline first
+Show the narrative structure as short bullets and write no script yet:
 
-Show an outline and write no script yet. It has:
+- Open: the opening line, word for word from the brief.
+- Each part of the arc, one short line each, in their words where you can.
+- The ask.
+- Any gap you'd need filled, marked `[ask: ...]`.
 
-- The hook, word for word from brief.md.
-- Each part in their approved order, one line each, in their words where you can.
-- The closing ask.
-- Any gap you'd need them to fill, marked `[ask: ...]`.
+Then say, on its own line: "Want me to read this out loud so you can hear the shape?"
 
-End with exactly this question, on its own line:
+- If yes and you can run commands, save the outline as plain text in a temporary file (not in their folder), then read the file aloud. On a Mac: `say -r 165 -f "<that file>"`. On Windows, in PowerShell: `Add-Type -AssemblyName System.Speech; (New-Object System.Speech.Synthesis.SpeechSynthesizer).Speak([IO.File]::ReadAllText("<that file>"))`. Reading from a file keeps quotes and symbols in their words from breaking the command.
+- If you can't, say: "I can't play sound from here. Read it out loud yourself, or have someone read it to you. If your app has a read-aloud button under my message, that works too."
 
-"Is this the order you want? Say yes, or tell me what to move."
+Reason: an outline that sounds right out loud turns into a video that flows.
 
-Then wait for a clear yes. Write nothing until you have it. Their order wins over yours, even if you'd do it differently, because they know their customers. If they change something, show the new outline and ask the same question again.
+End with exactly: "Is this the order you want? Say yes, or tell me what to move."
 
-Here is an outline for an invented plumber:
+Wait for a clear yes. Their order wins over yours, because they know their customers. If they change something, show the new outline and ask again.
 
-> Here's the plan before I write anything.
->
-> 1. Open: "So the number one call I get in July is, my AC's blowing warm and there's ice all over the pipe outside."
-> 2. The real moment: the lady with the iced-up line and the gray filter.
-> 3. What to do: shut it off, let it thaw, change the filter.
-> 4. The ask: call us if it freezes again. [ask: should they call or book online?]
+Here is an outline for an invented pool service:
+
+> - Open: "hey, if your pool turned green right after a storm, you probably didn't do anything wrong."
+> - The storm knocks the power out, and the old dial timer stops.
+> - The real moment: pea soup, couldn't see the bottom step.
+> - What to do: match the timer to your phone, dump the skimmer basket.
+> - The ask: if it's already green, call me.
 >
 > Is this the order you want? Say yes, or tell me what to move.
 
@@ -55,48 +69,38 @@ Only after yes.
 
 Where the words come from:
 
-- answers.md is your main guide to how they talk. Reuse their phrases, their names for things, and the way they start and join sentences. If they say "the unit outside", don't write "condenser". Reason: their customers know that voice.
-- voice.md notes come second. Use them where answers.md doesn't show you something. Its In my own words part, if it's there, shows a phrase they use a lot and how they sign off. Use one only where it fits, and never put a belief from it into the script unless this video's answers say it too.
-- Never use their "never say" words. They told you so.
-- Use no fact, number, price, time, customer reaction or habit of theirs that isn't in answers.md. Where the script needs one, write `[ask: ...]` with the question, for example: "Let it thaw for [ask: how long does it take to thaw?] before you turn it back on." Reason: anything you invent, they will say on camera as if it were true.
-- Keep the hook in their words. You may drop filler sounds like "um" and "uh". Change nothing else.
-- Write sentences the length they speak. If they talk in long, easy sentences joined with "and", write that way.
+- Their answers in 1-brief.md are your main guide. Reuse their phrases, their names for things, and how they start and join sentences. If they say "the gray box on the side of the house", don't write "timer control unit".
+- voice.md notes and samples come second, where the answers don't show you something.
+- Never use their "never say" words.
+- Use no fact, number, price, time, customer reaction or habit that isn't in the brief. Where the script needs one, write `[ask: ...]` with the question. Use an outside finding only if it's in the brief with its link. Reason: anything you invent, they'll say on camera as if it were true.
+- Keep the opening line in their words. You may drop "um" and "uh". Change nothing else.
+- Write sentences the length they speak.
 
-Format, so it can be recorded one piece at a time:
+Format:
 
-- A title line with the topic, starting with `# `.
-- Takes, each under its own label line: `## Take 1`, `## Take 2` and so on. A take is one short piece they record in one go. Make each about 40 words, with a blank line before and after each label line.
-- After the last take: "Word count: N (aim for 120 to 170)". Count only words they will say out loud, leaving out the take labels and anything in brackets.
-- Last line: "Read it out loud with a timer on your phone. Aim for 60 to 90 seconds."
+- A `# ` title line with the topic.
+- `## Outline`: the bullets they approved.
+- `## Take 1`, `## Take 2` and so on. A take is one short piece they record in one go, about 30 to 40 words. A blank line before and after each label line.
+- After the last take: "Word count: N (aim for 120 to 170)". Count only words they'll say out loud.
+- Then this line: "You don't have to say it word for word on camera. Keep to the outline and say it your way. The outline is what matters."
 
-Total length is 120 to 170 words, about 60 to 90 seconds out loud. If your draft runs over 170, don't trim every line. Tell them which take you'd cut and why, and ask before cutting. Reason: trimming every line squeezes their voice out of all of it.
+120 to 170 words is about a minute out loud. If you go over 170, don't trim every line: say which take you'd cut and why, and ask first.
 
-A take for the invented plumber looks like this:
+Save it as 2-script.md in the video's folder, then show the whole script in the chat. If there are `[ask: ...]` gaps, ask them to answer each out loud and put in their answer, in their words.
 
-> ## Take 2
->
-> I had a lady last summer, she'd had it cranked all day, and the whole line was a block of ice. I pulled the filter and it was gray. Hadn't been changed since they moved in.
+Tell them, plainly, once: "Going off the script on camera is fine. If you remember the outline, you'll say it better in your own words than reading mine."
 
-Save the script as script.md in the video's folder, then show the whole script in the chat so they can read it right away. If there are `[ask: ...]` gaps, ask them to answer each one out loud, and put their answer in using their words.
-
-When they're happy with it, tell them the next step: open a new chat (or a new task) and say "check my script". Reason: a fresh conversation catches habits this one can't see in its own writing.
+Then the next step: "Open a new chat, or a different AI like ChatGPT or Gemini, and say 'review my script'. A fresh one catches what this chat can't see in its own writing."
 
 ## Step 3: Changes
 
-They'll read the script out loud and find lines that sound stiff. They'll tell you in chat ("take 3 sounds weird") or write notes into script.md, like `[me: I'd never say "ensure", I'd say "make sure"]`.
+They'll read it out loud and find lines that sound stiff. They'll say so ("take 3 sounds weird"), or type notes into 2-script.md like `[me: I'd never say "ensure"]`, or bring findings from 3-review.md.
 
-- Change only the lines they name or mark. Leave every other word alone, because they may have already practiced those lines.
-- Remove each `[me: ...]` note once you've handled it.
-- The same rules apply: their words, nothing invented, `[ask: ...]` for gaps.
-- Save script.md, then list what changed, before and after:
-
-> Take 3, before: "Ensure you replace your filter on a regular basis."
-> Take 3, after: "Just change the filter, that's most of it right there."
-
-- Then give the new word count.
+- Change only the lines they name or mark. Leave every other word alone; they may have practiced those lines.
+- Remove each `[me: ...]` note once handled.
+- Same rules: their words, nothing invented, `[ask: ...]` for gaps.
+- Save, then list each change, before and after, and the new word count.
 
 ## If you can't save files
 
-If this chat can't save files, print the whole script with the file name script.md on the line above it, and tell them: "Copy this into a text file called script.md in your video folder." If their computer adds .txt to the end of the name, that's fine. After any change, print the whole script again, so they can replace the file in one go.
-
-If the earlier files aren't in reach, ask them to paste brief.md, answers.md and voice.md, one at a time. If they ask you to change lines and script.md isn't in reach, ask them to paste script.md too, with any `[me: ...]` notes they typed into it.
+Print the whole script with the file name 2-script.md on the line above it, and tell them to save it in their video's folder. After any change, print the whole script again. If the files aren't in reach, ask them to paste 1-brief.md and voice.md, and 2-script.md too if they want changes.
