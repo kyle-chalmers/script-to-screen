@@ -109,8 +109,8 @@ Setup, once:
 Pre-production, for each video:
 
 3. **plan my video**: Claude asks your topic, offers a quick look at what customers ask online (every finding linked) or lets you skip it, then asks four story questions you answer out loud. It shows your opening line, your real moment and the order of the video back to you, word for word, and saves `1-brief.md` in a new numbered folder after your yes.
-4. **write my script**: Claude shows a short bullet outline first and can read it out loud so you hear the shape. After your yes, it writes `2-script.md` in short numbered takes of about a minute in all.
-5. **review my script**: Claude hands your script to a fresh reviewer that hasn't seen the chat that wrote it (where the app can start one; otherwise it gives you one thing to paste into a new chat, or use ChatGPT or Gemini), and you read your script out loud while it works. The reviewer checks for claims that may not be true, lines that pull against your mission, and writing that won't sound like you. It saves `3-review.md` and never changes your script. You decide each finding.
+4. **write my script**: Claude shows a short bullet outline first and can read it out loud so you hear the shape. After your yes, it writes `2-script.md` in short numbered takes of about a minute in all, then offers a fresh review (step 5) right away.
+5. **review my script**: write my script offers this as soon as your script is saved; say "review my script" to run it any time later. Claude hands your script to a fresh reviewer that hasn't seen the chat that wrote it (where the app can start one; otherwise it gives you one thing to paste into a new chat, or use ChatGPT or Gemini), and you read your script out loud while it works. The reviewer checks for claims that may not be true, lines that pull against your mission, and writing that won't sound like you. It saves `3-review.md` and never changes your script. You decide each finding.
 
 Production:
 

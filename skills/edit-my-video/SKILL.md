@@ -46,18 +46,18 @@ If My Videos has a `studio.md`, read its `Editing:` line first. "Editing: guided
 
 If you can run commands on their computer (for example in Claude Code or Cowork), check, in this order, and stop at the first that works:
 
-1. `uv --version`. If it works, ask once: "The first edit downloads about 250 MB of free editing programs. OK?" On yes, the editing programs run with `uv run --with faster-whisper --with imageio-ffmpeg python`.
-2. `python3 -m pip --version` (on Windows, `python -m pip --version`). If it works, ask before installing: "Editing needs two free programs, about 250 MB. Install them?" On yes: `python3 -m pip install faster-whisper imageio-ffmpeg`, then run with `python3`.
+1. `uv --version`. If it works, ask once: "The first edit downloads about 250 MB of free editing programs. OK?" On yes, the editing programs run with `uv run --python 3.12 --with faster-whisper --with imageio-ffmpeg python`. (`--python 3.12` matters: the speech program doesn't work yet on the newest Python, and uv fetches 3.12 on its own if it's missing.)
+2. `python3 -m pip --version` (on Windows, `python -m pip --version`). If it works, ask before installing: "Editing needs two free programs, about 250 MB. Install them?" On yes: `python3 -m pip install faster-whisper imageio-ffmpeg`, then run with `python3`. If the install says no matching version, their Python is too new for the speech program; use Path 2.
 3. Neither: offer uv. "One small free installer, no password needed. Want me to run it?" On a Mac or Linux: `curl -LsSf https://astral.sh/uv/install.sh | sh`. On Windows, in PowerShell: `powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"`. Then use option 1.
 
 If any install fails twice, or you can't run commands at all, or they'd rather not install anything, use Path 2. Say: "I'll give you a cut list and the exact clicks for a free editor instead."
 
-That 250 MB includes a speech-to-text model, downloaded once. If the download is blocked, use Path 2.
+That 250 MB includes a speech-to-text model, downloaded once. Some apps, Cowork among them, can't reach huggingface.co, where the model normally comes from. The program handles that itself: it prints "Getting the same model from GitHub instead" and carries on, so don't stop or ask anything when you see that line. Don't tell them a VPN or their internet is the cause. Only if the program still fails after that (it stops with an error) go to Path 2, and say: "This app can't download the speech model, so I'll give you a cut list and the exact clicks for a free editor instead."
 
 ## Path 1: Automatic
 
 1. Save the editing program below as `edit_video.py` in a temporary folder, not in their video folder, exactly as written.
-2. Plan the cuts. Run it with `plan` and the full path of the video folder in quotes, for example: `uv run --with faster-whisper --with imageio-ffmpeg python edit_video.py plan "/Users/sam/Desktop/My Videos/1 green pool after a storm"`. It reads every clip, writes `edit/transcript.md` (every word with its time) and `edit/cut-list.md`, and prints the cut list.
+2. Plan the cuts. Run it with `plan` and the full path of the video folder in quotes, for example: `uv run --python 3.12 --with faster-whisper --with imageio-ffmpeg python edit_video.py plan "/Users/sam/Desktop/My Videos/1 green pool after a storm"`. It reads every clip, writes `edit/transcript.md` (every word with its time) and `edit/cut-list.md`, and prints the cut list.
 3. Show the cut list in plain words, for example:
 
    > Here's what I'd cut:
@@ -217,10 +217,36 @@ def captions(video_dir, model=None):
         print("Saved edit/edited.mp4 and edit/captions.srt (this computer can't burn captions into the picture)")
 
 
+MODEL_URL = "https://github.com/kyle-chalmers/script-to-screen/releases/download/model-base.en/faster-whisper-base.en.tar.gz"
+MODEL_SHA256 = "fc1241e23bb6fb4966d841221fbf153da3e7e96c553815fbe54e5271c39c372e"
+
+
+def load_model(name):
+    from faster_whisper import WhisperModel
+    try:
+        return WhisperModel(name, device="cpu", compute_type="int8")
+    except Exception as e:
+        if name != "base.en":  # shortcut: only base.en is mirrored on GitHub; mirror "base" too if non-English users hit this
+            raise
+        print(f"Couldn't get the speech model from huggingface.co ({type(e).__name__}). Getting the same model from GitHub instead.")
+    d = Path.home() / ".cache" / "script-to-screen" / "faster-whisper-base.en"
+    if not (d / "model.bin").exists():
+        import hashlib, tarfile, urllib.request
+        d.parent.mkdir(parents=True, exist_ok=True)
+        tmp = d.parent / "faster-whisper-base.en.tar.gz"
+        urllib.request.urlretrieve(MODEL_URL, tmp)
+        if hashlib.sha256(tmp.read_bytes()).hexdigest() != MODEL_SHA256:
+            tmp.unlink()
+            sys.exit("The speech model download from GitHub was incomplete or changed. Run it again.")
+        with tarfile.open(tmp) as t:
+            t.extractall(d.parent, **({"filter": "data"} if hasattr(tarfile, "data_filter") else {}))
+        tmp.unlink()
+    return WhisperModel(str(d), device="cpu", compute_type="int8")
+
+
 if __name__ == "__main__":
-    from faster_whisper import WhisperModel  # usage: python edit_video.py plan|render|captions "<video folder>"
-    step, folder = sys.argv[1], Path(sys.argv[2])
-    model = None if step == "captions" else WhisperModel(os.environ.get("WHISPER_MODEL", "base.en"), device="cpu", compute_type="int8")
+    step, folder = sys.argv[1], Path(sys.argv[2])  # usage: python edit_video.py plan|render|captions "<video folder>"
+    model = None if step == "captions" else load_model(os.environ.get("WHISPER_MODEL", "base.en"))
     {"plan": plan, "render": render, "captions": captions}[step](folder, model)
 ```
 
