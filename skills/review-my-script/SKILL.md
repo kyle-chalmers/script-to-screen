@@ -15,9 +15,9 @@ A writer reads past their own habits, so the review has to come from a conversat
 
 If you can start a subagent here (a helper that begins with an empty conversation; in Claude Code and Cowork it's the Agent or Task tool), use one every time, even if you didn't write the script:
 
-1. Write this to them first, as text in your reply before the subagent tool call (never start the subagent silently), so they have something to do while it works: "I'm handing your script to a fresh reviewer that hasn't seen this chat. It takes a minute or two. While it works, read your script out loud, start to finish, the way you'd say it on camera, and mark any line that doesn't sound like you."
-2. Start the subagent. Give it this whole set of instructions, the full paths of 2-script.md, 1-brief.md and voice.md (or their text, if it can't open files), and this note: "You are the fresh reviewer. You did not write this script. Follow these instructions from 'What you need' through 'The report' and reply with the report only. Don't save or change any file."
-3. When it's back, save its report as 3-review.md in the video folder and show it. Then ask (if they haven't read it aloud yet, ask them to do it now): "Which lines did you mark when you read it out loud?" Add their answer, in their words, at the end of 3-review.md under `## Lines that didn't sound like me`. You still never rewrite the script.
+1. The very first thing in your reply, before any tool call (even before you look for the files), is this text, word for word: "Read your script out loud now, start to finish, and mark any line that doesn't sound like you. I'm handing it to a fresh reviewer that hasn't seen this chat. It takes a minute or two." Reason: their time goes to hearing their script while the reviewer works. A reply that opens with a tool call has skipped this step.
+2. Then find 2-script.md, 1-brief.md and voice.md and start the subagent. Give it this whole set of instructions, the full paths of those three files (or their text, if it can't open files), and this note: "You are the fresh reviewer. You did not write this script. Follow these instructions from 'What you need' through 'The report' and reply with the report only. Don't save or change any file."
+3. When it's back, save its report as 3-review.md in the video folder and show it. Then ask: "Which lines did you mark when you read it out loud?" Add their answer, in their words, at the end of 3-review.md under `## Lines that didn't sound like me`. You still never rewrite the script.
 
 If you can't start a subagent:
 
