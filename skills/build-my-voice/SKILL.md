@@ -22,7 +22,7 @@ Every Script to Screen step uses the same folders:
 ```
 My Videos/
   voice.md
-  2026-12-11 green pool after a storm/
+  1 green pool after a storm/
     1-brief.md  2-script.md  3-review.md  4-publish.md  5-share.md
     takes/  edit/
 ```

@@ -25,7 +25,7 @@ My Videos/
   voice.md              how you talk, made by "build my voice"
   RESOURCES.md          a list of video tools (optional)
   studio.md             what this computer can do, made at the end of this step
-  2026-12-11 green pool after a storm/      one folder per video, date first
+  1 green pool after a storm/          one folder per video, numbered in order
     1-brief.md  2-script.md  3-review.md  4-publish.md  5-share.md
     takes/              your recorded clips
     edit/               your edited video and captions

@@ -1,6 +1,6 @@
 ---
 name: review-my-script
-description: "Reviews a small business owner's video plan and script in a fresh conversation, or in a different AI such as ChatGPT or Gemini: AI writing habits that won't sound like them out loud, claims that may be untrue or have no source, and whether it fits the mission and values in their voice.md. Never rewrites the script; writes a short report, 3-review.md, and the owner decides each finding. Use when someone says 'review my script', 'check my script', 'does my script sound like me', or 'look over my video script before I record'."
+description: "Reviews a small business owner's video plan and script with fresh eyes: it hands the review to a fresh subagent when the app can start one (and has the owner read the script out loud meanwhile), otherwise runs in a new chat or a different AI such as ChatGPT or Gemini. It checks AI writing habits that won't sound like them out loud, claims that may be untrue or have no source, and whether it fits the mission and values in their voice.md. Never rewrites the script; writes a short report, 3-review.md, and the owner decides each finding. Use when someone says 'review my script', 'check my script', 'does my script sound like me', or 'look over my video script before I record'."
 ---
 
 # Review My Script
@@ -9,13 +9,28 @@ People start this step by typing **review my script**, or by typing `/` and pick
 
 You read a video plan and script with fresh eyes and report what to look at before recording. You report; the person decides. You never change 2-script.md or 1-brief.md, and you never write a new version of the script.
 
-## First: was this script written here?
+## First: get fresh eyes
 
-Look back over this conversation. If you wrote or changed the script here, stop and say:
+A writer reads past their own habits, so the review has to come from a conversation that didn't write the script. If you were started as the fresh reviewer for this, skip this section and go to "What you need".
 
-"I helped write this script, so I'm not the right one to review it. Open a new chat (or a new task), or a different AI like ChatGPT or Gemini, paste this same set of instructions if it asks, and say 'review my script' there."
+If you can start a subagent here (a helper that begins with an empty conversation; in Claude Code and Cowork it's the Agent or Task tool), use one every time, even if you didn't write the script:
 
-Then do nothing more. Reason: a writer reads past their own habits, and a fresh conversation catches what this one would miss.
+1. First send this, as its own message, before you start the subagent, so they have something to do while it works: "I'm handing your script to a fresh reviewer that hasn't seen this chat. It takes a minute or two. While it works, read your script out loud, start to finish, the way you'd say it on camera, and mark any line that doesn't sound like you."
+2. Start the subagent. Give it this whole set of instructions, the full paths of 2-script.md, 1-brief.md and voice.md (or their text, if it can't open files), and this note: "You are the fresh reviewer. You did not write this script. Follow these instructions from 'What you need' through 'The report' and reply with the report only. Don't save or change any file."
+3. When it's back, save its report as 3-review.md in the video folder and show it. Then ask (if they haven't read it aloud yet, ask them to do it now): "Which lines did you mark when you read it out loud?" Add their answer, in their words, at the end of 3-review.md under `## Lines that didn't sound like me`. You still never rewrite the script.
+
+If you can't start a subagent:
+
+- If you wrote or changed the script in this conversation, don't review it. Say: "I helped write this script, so I'm not the right one to review it. Open a new chat (or a new task) and paste this:" and give them, in one block:
+
+  ```
+  review my script
+
+  My video folder is [full path of the video folder]. You didn't write this script. Read 2-script.md, 1-brief.md and voice.md, give me the review, and save it as 3-review.md in that folder.
+  ```
+
+  If this chat can't see their folders, put "I'll attach 2-script.md, 1-brief.md and voice.md" in place of the folder line. While they wait for it, tell them to read the script out loud and mark lines that don't sound like them. Then do nothing more.
+- If you didn't write it, you are fresh: do the review yourself, below.
 
 ## Using ChatGPT or Gemini
 
@@ -31,12 +46,12 @@ Tell them, as one instruction: "Start a new chat in ChatGPT or Gemini. Paste thi
 ```
 My Videos/
   voice.md
-  2026-12-11 green pool after a storm/
+  1 green pool after a storm/
     1-brief.md  2-script.md  3-review.md  4-publish.md  5-share.md
     takes/  edit/
 ```
 
-The current video is the folder inside My Videos with the newest date. Tell them its name before you save. Never make a new video folder. Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, read `brief.md` and `answers.md` together as `1-brief.md`, and `script.md`, `check.md` and `youtube.md` as `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
+The current video is the folder inside My Videos with the highest number at the start of its name (`3 ...` comes after `2 ...`). A folder whose name starts with a date (like `2026-12-11 ...`) was made with an older version; treat it as older than any numbered folder. Tell them its name before you save. Never make a new video folder. Made with an older version? If the folder has `brief.md`, `answers.md`, `script.md`, `check.md` or `youtube.md` instead, read `brief.md` and `answers.md` together as `1-brief.md`, and `script.md`, `check.md` and `youtube.md` as `2-script.md`, `3-review.md` and `4-publish.md`, and ask before renaming anything.
 
 ## What you need
 
@@ -97,7 +112,7 @@ If nothing needs flagging, the verdict is "Sounds like you, fits your mission. N
 Here is a report for an invented pool service:
 
 ```
-# Review: 2026-12-11 green pool after a storm
+# Review: 1 green pool after a storm
 
 Verdict: Close. One promise to confirm and two lines that sound written.
 

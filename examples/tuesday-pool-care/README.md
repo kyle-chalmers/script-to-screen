@@ -2,7 +2,7 @@
 
 Tuesday Pool Care is a made-up business: a one-truck pool service in Phoenix. Every answer in these files was written to show what the files look like, not dictated by a real owner. The owner wants a short video for customers whose pool turned green after a summer storm, and this folder holds every file the nine steps made for that one video.
 
-In a real My Videos folder, `voice.md` sits at the top and the rest sit in a video folder named `2026-12-11 green pool after a storm`. Here they share one folder so they're easy to browse.
+In a real My Videos folder, `voice.md` sits at the top and the rest sit in a video folder named `1 green pool after a storm`. Here they share one folder so they're easy to browse.
 
 ## The files, in the order the nine steps make them
 

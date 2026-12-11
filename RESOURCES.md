@@ -46,10 +46,10 @@ Start with the easy ones. Everything I mark "needs code" is what I run for my ow
 
 ### Editing
 
-- [CapCut](https://www.capcut.com). Others use. Easy. Free editor on phone and computer, with captions built in. I edited in it before I moved my editing to Claude Code.
+- [CapCut](https://www.capcut.com). Others use. Easy. Free editor on phone and computer, with captions built in.
 - [Descript](https://www.descript.com). Others use. Easy. You edit the video by editing its transcript, like a document: delete a sentence and the video cuts with it.
 - [iMovie](https://support.apple.com/imovie). Others use. Easy. Free on Mac and iPhone, good for trims and joining takes.
-- [Claude Code](https://www.claude.com/product/claude-code). Kyle uses. Needs code. I have Claude assemble the cut from my takes, trim the pauses and run checks, then I review it.
+- [Claude Code](https://www.claude.com/product/claude-code). Kyle uses. Needs code. I record in Cap, then have Claude assemble the cut from my takes, trim the pauses and run checks, and I review it.
 - [ffmpeg](https://ffmpeg.org). Kyle uses. Needs code. A free program you run by typing commands. It cuts and joins video. "edit my video" uses it to make your edited video, and "share my video" uses it to pull a still or a short GIF from it.
 
 ### Motion graphics (titles and diagrams that move)
