@@ -241,13 +241,7 @@ You can also open `2-script.md` in a text editor (right-click the file and choos
 
 The chat that wrote your script reads right past its own habits, the same way it's hard to proofread your own email. A reviewer that never saw that chat reads it cold and catches what the first one missed.
 
-1. Type:
-
-   ```
-   review my script
-   ```
-
-   Or type `/` and pick **review-my-script**.
+1. Right after it saves your script, write my script asks: "Want a fresh reviewer to check it before you record?" Say yes. (Said no, or coming back later? Type `review my script`, or type `/` and pick **review-my-script**.)
 2. Where Claude can start a helper with a fresh conversation, it hands the review to one. While it works (a minute or two), read your script out loud, start to finish, the way you'd say it on camera. Mark any line that doesn't sound like you, and tell Claude which ones when it asks.
 3. If Claude can't start a helper, it gives you one block to paste into a new chat (in Cowork, a new task). Paste it there. Or, in ChatGPT or Gemini: start a new chat, paste the whole review-my-script skill, attach `2-script.md`, `1-brief.md` and `voice.md`, and save the answer as `3-review.md` in your video folder.
 
@@ -511,7 +505,7 @@ Once you've made one video, the next ones go faster. Pick a regular time each we
 1. **Pick a question (2 minutes).** Think of a question a customer asked you this week. That's your topic.
 2. **Plan (10 minutes).** Say "plan my video" and answer the four questions out loud.
 3. **Write (5 minutes).** Say "write my script", listen to the outline, and approve it.
-4. **Review (5 minutes).** Say "review my script" and read your script out loud while the fresh reviewer works. Decide each finding.
+4. **Review (5 minutes).** Say yes when write my script offers a fresh review, and read your script out loud while the reviewer works. Decide each finding.
 5. **Record (10 minutes).** Say "record my video" and go one take at a time.
 6. **Edit and publish (15 minutes).** Say "edit my video", then "publish my video".
 7. **Share (5 minutes).** Say "share my video" and post it.
